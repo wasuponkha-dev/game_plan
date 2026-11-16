@@ -7,3 +7,6 @@ Thumbs.db
 .obsidian/plugins/*/main.js
 .obsidian/plugins/*/styles.css
 .obsidian/themes/
+
+# ภาพแคปจากคลิปของคนอื่น — ใช้ประกอบโน้ตในเครื่องเท่านั้น ไม่ push ขึ้น remote
+10-Games/*/07-Assets/frames/
