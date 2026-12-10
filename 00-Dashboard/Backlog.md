@@ -1,6 +1,6 @@
 ---
 type: dashboard
-updated: 2026-11-16
+updated: 2026-12-10
 ---
 
 # 📚 คิวเกมที่รอเล่น
@@ -12,7 +12,7 @@ updated: 2026-11-16
 | # | เกม | เครื่อง | ชม. โดยประมาณ (100%) | ความยาก 100% | หมายเหตุ |
 |---|---|---|---|---|---|
 | 1 | [[10-Games/Stardew-Valley/00-Index\|Stardew Valley]] | PC | ? | ? | มีแผนพร้อมแล้ว: [[Stardew-200-Days-Plan]] (200 วัน จบ 100%) · ยังไม่ประเมินชั่วโมง/ความยากเอง |
-| 2 | | | | | |
+| 2 | [[10-Games/Ragnarok-Online-3/00-Index\|Ragnarok Online 3]] | PC / มือถือ | ไม่มีจุดจบ (MMO) | ? | เกมยังไม่เปิด · รอ Evolution Test ม.ค. 2027 · จะเล่น [[10-Games/Ragnarok-Online-3/05-Builds/Royal-Guard\|Royal Guard]] |
 | 3 | | | | | |
 
 > [!note] ความยาก 100% ให้ประเมิน 1–5
