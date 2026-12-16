@@ -41,6 +41,7 @@ PoE2 เป็นเกมแบบลีก ไม่มีจุดจบ 100%
 - 🌳 [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-ลำดับพาสซีฟ|ลำดับกดพาสซีฟทีละแต้ม]] — 149 แต้มตามลำดับ พร้อมรูปและทำแล้วได้อะไร
 - ⚔️ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-คอมโบสกิล|คอมโบสกิลแต่ละช่วง]] — ปุ่มแนะนำ · คอมโบเคลียร์ฝูง · คอมโบสู้บอส ทั้ง 8 ช่วง
 - 🛡️ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-ออฟไอเทม|ออฟไอเทมแนะนำแต่ละช่วง]] — ฐานไอเทม · ออฟที่ต้องหา · ลำดับหาของ ตั้งแต่ Act 1 ถึงของเป้าหมาย
+- ⚖️ [[10-Games/Path-of-Exile-2/05-Builds/WB-Shield-Wall-แผนเล่น-เทียบ-SoK|Warbringer Shield Wall เทียบ Smith of Kitava]] — ทางเลือก Ascendancy อีกตัว · ตารางเทียบ · Ascendancy · พาสซีฟ · คอมโบ · ของ
 - [[10-Games/Path-of-Exile-2/05-Builds/Smith-of-Kitava-Shield-Wall|Smith of Kitava — Shield Wall]] — บิลด์เป้าหมาย Lv 98: ตัวเลข สกิล ไอเทม พาสซีฟ จาก PoB
 - [[10-Games/Path-of-Exile-2/99-Sources|99-Sources]] — แหล่งอ้างอิง
 
