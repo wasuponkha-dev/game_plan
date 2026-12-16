@@ -40,13 +40,13 @@ tags: [build, poe2, warrior, combo]
 
 | ปุ่ม | รูป | สกิล | ทำแล้วได้อะไร |
 |---|---|---|---|
-| เมาส์ซ้าย | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteBoneshatter.webp) | Boneshatter | ปุ่มที่กดบ่อยสุด ไว้ตามเก็บมอนที่ใกล้มึน |
-| เมาส์ขวา | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteDoubleSlam.webp) | Rolling Slam (Lv 1) | เปิดฉาก ปั๊มแถบมึน + กลิ้งเข้าฝูง |
-| เมาส์กลาง | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/TwoHandMaceDefaultSkill.webp) | Mace Strike | ตีบอส/rare ตัวเดียว |
-| Q | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteInfernalCry.webp) | Infernal Cry | Empower + มอนตายระเบิดไฟ |
-| W | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/DuelistInsultingCry.webp) | Intimidate | Empower ให้ตีแล้วปล่อยคลื่นกระแทก |
-| E | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/SorceressFrostBomb.webp) | Frost Bomb | ลดค่าต้านทานธาตุมอนก่อนสู้บอส |
-| R | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/HeraldOfAshSkill.webp) | Herald of Ash | เปิดค้างไว้ (ใช้ Spirit) ไม่ต้องกดซ้ำ |
+| เมาส์ซ้าย | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteboneshatter.webp) | Boneshatter | ปุ่มที่กดบ่อยสุด ไว้ตามเก็บมอนที่ใกล้มึน |
+| เมาส์ขวา | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutedoubleslam.webp) | Rolling Slam (Lv 1) | เปิดฉาก ปั๊มแถบมึน + กลิ้งเข้าฝูง |
+| เมาส์กลาง | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/onehandmacedefaultskill.webp) | Mace Strike | ตีบอส/rare ตัวเดียว |
+| Q | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteinfernalcry.webp) | Infernal Cry | Empower + มอนตายระเบิดไฟ |
+| W | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistinsultingcry.webp) | Intimidate | Empower ให้ตีแล้วปล่อยคลื่นกระแทก |
+| E | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressfrostbomb.webp) | Frost Bomb | ลดค่าต้านทานธาตุมอนก่อนสู้บอส |
+| R | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/heraldofashskill.webp) | Herald of Ash | เปิดค้างไว้ (ใช้ Spirit) ไม่ต้องกดซ้ำ |
 
 ### คอมโบเคลียร์ฝูง
 
@@ -80,9 +80,9 @@ tags: [build, poe2, warrior, combo]
 
 | ปุ่ม | รูป | สกิล | ทำแล้วได้อะไร |
 |---|---|---|---|
-| เมาส์กลาง | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BrutePerfectStrike.webp) | Perfect Strike (แทน Mace Strike) | ดาเมจบอสหลัก **กดค้าง ปล่อยตรงจังหวะ** |
+| เมาส์กลาง | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteperfectstrike.webp) | Perfect Strike (แทน Mace Strike) | ดาเมจบอสหลัก **กดค้าง ปล่อยตรงจังหวะ** |
 | Q / W | | Infernal Cry / Intimidate + **Raging Cry** | ตะโกนแล้ว**ได้ Rage** → ดาเมจเพิ่ม |
-| T | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowDarkWhispers.webp) | Whispers of the Damned (ถ้ามี Dagger) | Empower ให้ตีติดดาเมจเคออสเพิ่ม |
+| T | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowdarkwhispers.webp) | Whispers of the Damned (ถ้ามี Dagger) | Empower ให้ตีติดดาเมจเคออสเพิ่ม |
 
 ### คอมโบเคลียร์ฝูง
 
@@ -109,14 +109,14 @@ tags: [build, poe2, warrior, combo]
 
 | ปุ่ม | รูป | สกิล | ชุดอาวุธ | ทำแล้วได้อะไร |
 |---|---|---|---|---|
-| เมาส์ซ้าย | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteShieldWall.webp) | **Shield Wall** | 1 | สร้างกำแพง ปุ่มหลักที่กดรัวที่สุด |
-| เมาส์ขวา | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteShieldCharge.webp) | Shield Charge (กดค้าง) | 1 | พุ่งชนฝูง **ทำกำแพงแตก** + บล็อกทุกการโจมตีระหว่างพุ่ง |
-| เมาส์กลาง | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteLeapSlam.webp) | Leap Slam | 1 | เดินทาง + เป็น Slam **ทำกำแพงแตก**ได้ |
-| Q | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteInfernalCry.webp) | Infernal Cry | 2 | ทำกำแพงแตก + Empower + Rage |
-| W | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/DuelistInsultingCry.webp) | Intimidate | 2 | ทำกำแพงแตก + Empower คลื่นกระแทก |
-| E | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteShockwaveTotem.webp) | Shockwave Totem | 1 | วางข้างบอส ทุบพื้นซ้ำๆ |
-| T | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/ShadowDarkWhispers.webp) | Whispers of the Damned | 2 | ทำกำแพงแตก + ดาเมจเคออส (ถ้ามี Dagger) |
-| R | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/HeraldOfAshSkill.webp) | Herald of Ash | — | เปิดค้าง |
+| เมาส์ซ้าย | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldwall.webp) | **Shield Wall** | 1 | สร้างกำแพง ปุ่มหลักที่กดรัวที่สุด |
+| เมาส์ขวา | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldcharge.webp) | Shield Charge (กดค้าง) | 1 | พุ่งชนฝูง **ทำกำแพงแตก** + บล็อกทุกการโจมตีระหว่างพุ่ง |
+| เมาส์กลาง | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteleapslam.webp) | Leap Slam | 1 | เดินทาง + เป็น Slam **ทำกำแพงแตก**ได้ |
+| Q | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteinfernalcry.webp) | Infernal Cry | 2 | ทำกำแพงแตก + Empower + Rage |
+| W | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistinsultingcry.webp) | Intimidate | 2 | ทำกำแพงแตก + Empower คลื่นกระแทก |
+| E | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshockwavetotem.webp) | Shockwave Totem | 1 | วางข้างบอส ทุบพื้นซ้ำๆ |
+| T | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowdarkwhispers.webp) | Whispers of the Damned | 2 | ทำกำแพงแตก + ดาเมจเคออส (ถ้ามี Dagger) |
+| R | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/heraldofashskill.webp) | Herald of Ash | — | เปิดค้าง |
 
 ### คอมโบเคลียร์ฝูง — "วาง แล้วทำให้แตก"
 
@@ -149,8 +149,8 @@ tags: [build, poe2, warrior, combo]
 
 | ปุ่ม | รูป | สกิล | ชุดอาวุธ | ทำแล้วได้อะไร |
 |---|---|---|---|---|
-| W (แทน Intimidate) | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/WarriorShieldingCry.webp) | **Fortifying Cry** | 2 | ทำกำแพงแตก + **Guard** ซับดาเมจ + Shield Wave ตอนตีด้วยโล่ครั้งถัดๆ ไป |
-| Ctrl+R | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/AttritionSkill.webp) | Attrition | — | เปิดค้าง ยิ่งสู้ rare/บอสนานยิ่งแรง |
+| W (แทน Intimidate) | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warriorshieldingcry.webp) | **Fortifying Cry** | 2 | ทำกำแพงแตก + **Guard** ซับดาเมจ + Shield Wave ตอนตีด้วยโล่ครั้งถัดๆ ไป |
+| Ctrl+R | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/attritionskill.webp) | Attrition | — | เปิดค้าง ยิ่งสู้ rare/บอสนานยิ่งแรง |
 
 ### คอมโบเคลียร์ฝูง
 
@@ -211,9 +211,9 @@ Fortifying Cry ใส่ **Enraged Warcry I** → จ่าย Rage แทนร
 
 | ปุ่ม | รูป | สกิล | ทำแล้วได้อะไร |
 |---|---|---|---|
-| E หรือ Ctrl+Q | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteSunder.webp) | **Sunder** | ตีบอสที่เกราะแตกหมด → Sundered Armour |
-| Ctrl+R | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteScavengedPlating.webp) | Scavenged Plating | เปิดค้าง · ทำลายเกราะมอนหมด → ได้เกราะ + Thorns |
-| เมาส์ขวา | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/BruteShieldCharge.webp) | Shield Charge + **Rage III** | พุ่งชนแล้ว**ได้ Rage** → จ่าย Fortifying Cry ต่อ |
+| E หรือ Ctrl+Q | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutesunder.webp) | **Sunder** | ตีบอสที่เกราะแตกหมด → Sundered Armour |
+| Ctrl+R | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutescavengedplating.webp) | Scavenged Plating | เปิดค้าง · ทำลายเกราะมอนหมด → ได้เกราะ + Thorns |
+| เมาส์ขวา | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldcharge.webp) | Shield Charge + **Rage III** | พุ่งชนแล้ว**ได้ Rage** → จ่าย Fortifying Cry ต่อ |
 
 ### คอมโบเคลียร์ฝูง
 

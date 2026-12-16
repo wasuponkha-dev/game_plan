@@ -1,0 +1,7 @@
+/* จัดทุกช่องในตารางให้อยู่กึ่งกลางแนวตั้ง รูปไอคอนกับตัวหนังสือจะตรงแถวกัน */
+.markdown-rendered table td,
+.markdown-rendered table th,
+.cm-table-widget td,
+.cm-table-widget th { vertical-align: middle; }
+.markdown-rendered table td img,
+.cm-table-widget td img { vertical-align: middle; display: inline-block; }

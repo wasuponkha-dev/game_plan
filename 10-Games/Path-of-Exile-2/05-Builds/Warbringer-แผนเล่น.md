@@ -61,13 +61,13 @@ version: "1.0 (ข้อมูล ณ 2026-12-13)"
 
 ### เจมสกิล — ได้เม็ดไหนใส่อะไร
 
-| ลำดับ | ได้จาก | รูป | สกิล | ปุ่ม | Support |
-|---|---|---|---|---|---|
-| 0 | เริ่มเกม | ![Mace Strike\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/onehandmacedefaultskill.webp) | [Mace Strike](https://poe2db.tw/us/Mace_Strike) | X | ![Rage I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/ragesupport.webp) Rage I |
-| 1 | หีบในช่วงสอน | ![Rolling Slam\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutedoubleslam.webp) | [Rolling Slam](https://poe2db.tw/us/Rolling_Slam) | Y ✅ | ![Rapid Attacks I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/fasterattack.webp) Rapid Attacks I |
-| 2 | รางวัลเควสใน Clearfell | ![Earthquake\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteearthquake.webp) | [Earthquake](https://poe2db.tw/us/Earthquake) | RB | ![Magnified Area I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/increasedareaofeffectsupport.webp) Magnified Area I |
-| 3 | เจมเม็ดถัดไป | ![Boneshatter\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteboneshatter.webp) | [Boneshatter](https://poe2db.tw/us/Boneshatter) | RT | ![Impact Shockwave\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/impactshockwavesupport.webp) Impact Shockwave |
-| 4 | เจมเลเวล 3 เม็ดแรก | ![Shockwave Totem\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshockwavetotem.webp) | [Shockwave Totem](https://poe2db.tw/us/Shockwave_Totem) | LB | ![Prolonged Duration I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/moredurationsupport.webp) Prolonged Duration I |
+| ลำดับ | ได้จาก | รูป | สกิล | ปุ่ม | รูป | Support |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | เริ่มเกม | ![Mace Strike\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/onehandmacedefaultskill.webp) | [Mace Strike](https://poe2db.tw/us/Mace_Strike) | X | ![Rage I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/ragesupport.webp) | Rage I |
+| 1 | หีบในช่วงสอน | ![Rolling Slam\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutedoubleslam.webp) | [Rolling Slam](https://poe2db.tw/us/Rolling_Slam) | Y ✅ | ![Rapid Attacks I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/fasterattack.webp) | Rapid Attacks I |
+| 2 | รางวัลเควสใน Clearfell | ![Earthquake\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteearthquake.webp) | [Earthquake](https://poe2db.tw/us/Earthquake) | RB | ![Magnified Area I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/increasedareaofeffectsupport.webp) | Magnified Area I |
+| 3 | เจมเม็ดถัดไป | ![Boneshatter\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteboneshatter.webp) | [Boneshatter](https://poe2db.tw/us/Boneshatter) | RT | ![Impact Shockwave\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/impactshockwavesupport.webp) | Impact Shockwave |
+| 4 | เจมเลเวล 3 เม็ดแรก | ![Shockwave Totem\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshockwavetotem.webp) | [Shockwave Totem](https://poe2db.tw/us/Shockwave_Totem) | LB | ![Prolonged Duration I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/moredurationsupport.webp) | Prolonged Duration I |
 
 - **Spirit gem** (Freythorn ฆ่า King in the Mists): ![War Banner\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warbannerskill.webp) War Banner หรือ ![Herald of Ash\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/heraldofashskill.webp) Herald of Ash
 - ![Raise Shield\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldblock.webp) **Raise Shield** (B) ยกโล่รับท่าหนัก
