@@ -142,8 +142,8 @@ Smith of Kitava ต้องใส่ **เสื้อเกราะธรร�
 
 ## ต้องหาเพิ่ม
 
-- [ ] เส้นทางเล่นตั้งแต่เลเวล 1 (เลเวลไหนเปลี่ยนมาใช้ Shield Wall)
-- [ ] ลำดับลง Ascendancy ทั้ง 8 แต้ม
+- [x] เส้นทางเล่นตั้งแต่เลเวล 1 → [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-แผนเล่น-Lv1|แผนเล่นตั้งแต่ Lv 1]] (เปลี่ยนเป็น Shield Wall ที่ Lv 22)
+- [x] ลำดับลง Ascendancy → อยู่ในแผนเล่น
 - [ ] ไอเทมทางเลือกที่ถูกกว่า แทน Mageblood / Kalandra's Touch
 - [ ] สาเหตุ Spirit ติดลบใน PoB
 - [ ] ใช้ชุดอาวุธ 2 (Talisman) ตอนไหน

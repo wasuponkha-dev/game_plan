@@ -20,6 +20,7 @@ tags: [game, arpg, poe2]
 > **สถานะ:** ยังไม่เริ่มเล่น · เกมเปิดตัวเต็มแล้ว เล่นฟรี
 > **ลีกปัจจุบัน:** Conquerors of Wraeclast
 > **บิลด์ที่สนใจ:** Warrior / Smith of Kitava สาย Shield Wall → [[10-Games/Path-of-Exile-2/05-Builds/Smith-of-Kitava-Shield-Wall|โน้ตบิลด์]]
+> **เริ่มเล่น:** ⭐ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-แผนเล่น-Lv1|แผนเล่นตั้งแต่ Lv 1]] ← เปิดอันนี้ตอนเล่น
 
 ## เครื่องมือ
 
@@ -36,7 +37,11 @@ PoE2 เป็นเกมแบบลีก ไม่มีจุดจบ 100%
 
 ## 📂 ไฟล์ในโฟลเดอร์นี้
 
-- [[10-Games/Path-of-Exile-2/05-Builds/Smith-of-Kitava-Shield-Wall|Smith of Kitava — Shield Wall]] — ตัวเลข สกิล ไอเทม พาสซีฟ จาก PoB
+- ⭐ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-แผนเล่น-Lv1|แผนเล่นตั้งแต่ Lv 1]] — 8 ช่วงตั้งแต่ Act 1 ถึง Endgame · สกิลพร้อมรูป · ผังลำดับพาสซีฟและ Ascendancy · ของที่ห้ามพลาด
+- 🌳 [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-ลำดับพาสซีฟ|ลำดับกดพาสซีฟทีละแต้ม]] — 149 แต้มตามลำดับ พร้อมรูปและทำแล้วได้อะไร
+- ⚔️ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-คอมโบสกิล|คอมโบสกิลแต่ละช่วง]] — ปุ่มแนะนำ · คอมโบเคลียร์ฝูง · คอมโบสู้บอส ทั้ง 8 ช่วง
+- 🛡️ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-ออฟไอเทม|ออฟไอเทมแนะนำแต่ละช่วง]] — ฐานไอเทม · ออฟที่ต้องหา · ลำดับหาของ ตั้งแต่ Act 1 ถึงของเป้าหมาย
+- [[10-Games/Path-of-Exile-2/05-Builds/Smith-of-Kitava-Shield-Wall|Smith of Kitava — Shield Wall]] — บิลด์เป้าหมาย Lv 98: ตัวเลข สกิล ไอเทม พาสซีฟ จาก PoB
 - [[10-Games/Path-of-Exile-2/99-Sources|99-Sources]] — แหล่งอ้างอิง
 
 > โฟลเดอร์เนื้อเรื่อง เช็คลิสต์ โซน และบันทึกรายวัน ค่อยก๊อปจาก `_TEMPLATE-Game/` ตอนเริ่มเล่นจริง
