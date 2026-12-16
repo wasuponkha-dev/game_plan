@@ -48,6 +48,7 @@ tags: [game, arpg, poe2]
 | เครื่องมือ | ที่อยู่ |
 |---|---|
 | Path of Building (PoE2) v0.26.0 แบบ Portable | `E:\Tools\PathOfBuilding-PoE2\` · build เก็บใน `Builds\` |
+| Path of Building (PoE2) แบบ git clone (branch `dev`) — เครื่องนี้ | `D:\Developer\PathOfBuilding-PoE2\` · เปิดที่ `runtime\Path{space}of{space}Building-PoE2.exe` · อัปเดตด้วย `git pull` |
 | poe.ninja | ดู build ของคนอื่นแยกตามคลาส/สกิล |
 
 ---
