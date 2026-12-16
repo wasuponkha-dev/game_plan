@@ -9,9 +9,10 @@ version: "ก่อนเปิดตัว (ข้อมูล ณ 2026-12-10)"
 # 🛡️ Royal Guard
 
 **เส้นทาง:** Swordsman → Crusader → Paladin → Royal Guard
-**สายที่เลือก:** 🛡️ แทงค์ถือโล่ (ตัดสินใจ 2026-12-10)
+**สายที่เลือก:** 🛡️ แทงค์ถือโล่ (ตัดสินใจ 2026-12-10) · เล่นคนเดียว ชิวๆ วันละไม่เกิน 3 ชม.
 
 - ⭐ [[10-Games/Ragnarok-Online-3/05-Builds/RG-Tank-แผนเล่น-Lv1|แผนเล่นตั้งแต่ Lv 1]] ← เปิดอันนี้ตอนเล่น
+- [[10-Games/Ragnarok-Online-3/05-Builds/RG-Tank-เงิน-ตีบวก-อาชีพเสริม|เงิน ตีบวก อาชีพเสริม]]
 - [[10-Games/Ragnarok-Online-3/05-Builds/RG-Tank-ลำดับอัปสกิล|ลำดับอัปสกิล — เก็บเวลคนเดียว]]
 - [[10-Games/Ragnarok-Online-3/05-Builds/RG-Skills|สกิลทั้งหมด 50 ตัวพร้อมรูป]]
 - [[10-Games/Ragnarok-Online-3/05-Builds/RG-Tank-Talent|Talent + Soul Echo]]

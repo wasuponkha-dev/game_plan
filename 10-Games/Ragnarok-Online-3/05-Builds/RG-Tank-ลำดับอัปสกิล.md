@@ -12,7 +12,7 @@ version: "ก่อนเปิดตัว (ข้อมูล ณ 2026-12-10)"
 > ถือโล่ → รวมมอนราว 5 ตัว → ให้มอนตีเราเพื่อสะท้อนดาเมจ → ปิดด้วยสกิลตีหมู่
 
 > [!warning] ลำดับนี้ Claude จัดให้จากตัวเลขสกิลและเงื่อนไขปลดล็อก
-> ไม่ใช่บิลด์จากผู้เล่นที่ทดสอบจริง · ยังไม่รู้ว่าแต่ละคลาสได้กี่แต้ม และรีเซ็ตสกิลเสียเงินไหม จึงเรียงตามความสำคัญ อัปจากบนลงล่างเท่าที่แต้มมี
+> ไม่ใช่บิลด์จากผู้เล่นที่ทดสอบจริง · ยังไม่รู้ว่ารีเซ็ตสกิลเสียเงินไหม · จำนวนแต้มต่อคลาสประมาณไว้ด้านล่าง
 
 > [!caution] เวอร์ชันข้อมูล
 > จาก Ragnarok Wiki (เว็บแฟน) ดึงเมื่อ 2026-12-10 · วิกิไม่ระบุว่าเป็นเทสต์รอบไหน
@@ -30,6 +30,19 @@ graph LR
   SR1 --> SR3[Shield Reflect 3] --> RD
   SB3 --> SB5[Shield Boomerang 5] --> RS[Rapid Smiting 10] --> PSB[Powerful Shield Bash 5] --> SP[Shield Press 5]
 ```
+
+## 🎯 ถ้าแต้มจำกัด ใช้ตารางนี้
+
+ไกด์เทสต์จีน (ส.ค. 2026) อัปคลาสแรกรวมราว **40 แต้ม** และคลาสถัดๆ ไปราว **30 แต้ม** (Claude บวกจากบิลด์ตัวอย่าง ไม่ใช่ตัวเลขที่เกมประกาศ)
+
+| คลาส | แต้ม | อัปแบบนี้ |
+|---|---|---|
+| Swordsman | 40 | Sword Smash 1 · Increase Recuperative Power 1 · Bash 10 · Fatal Blow 1 · Magnum Break 10 · Provoke 10 · Endure 7 |
+| Crusader | 30 | Monster Resistance 1 · Auto Guard 5 · Smite 3 · Shield Boomerang 5 🔑 · Shield Reflect 3 🔑 · Devotion 1 🔑 · Riding 1 · Holy Cross 5 · Grand Cross 6 — **ไม่ได้ Faith** |
+| Paladin | 30 | Advanced Monster Resistance 1 · Rapid Smiting 10 🔑 · Battle Chant 10 🔑 · Fountain of Life 9 — **ไม่ได้ Crest of Light** |
+| Royal Guard | 30 | ตามตารางช่วงที่ 4 (27) + Shield Block 3 |
+
+ตารางแต่ละช่วงด้านล่างคือแบบเต็ม ใช้เมื่อแต้มจริงมากกว่านี้ · ไกด์จีนอัป Swordsman ต่างไปเล็กน้อย: Bash 10, Magnum Break 10, Provoke 5, Endure 5, Sword Mastery 9 · [ที่มา](https://ycnq04g75rww.feishu.cn/wiki/LC7kwLPoyi1pNkkfIevcAz3Wnzc)
 
 ## ช่วงที่ 1 — Swordsman
 
@@ -112,7 +125,7 @@ graph LR
 
 ## ยังไม่รู้ ต้องเช็กในเกม
 
-- [ ] แต้มสกิลต่อคลาส และกลับมาอัปสกิลคลาสเก่าหลังเปลี่ยนอาชีพได้ไหม
+- [ ] แต้มสกิลต่อคลาสที่แน่นอน (ตอนนี้ประมาณ 40/30/30/30) และกลับมาอัปสกิลคลาสเก่าหลังเปลี่ยนอาชีพได้ไหม
 - [ ] รีเซ็ตสกิลฟรีหรือเสียเงิน
 - [ ] Shield Reflect กับ Reflect Damage ทำงานพร้อมกันได้ไหม
 - [ ] สกิล Swordsman (Bash, Sword Smash, Magnum Break) ใช้กับอาวุธอะไรได้บ้าง

@@ -86,6 +86,7 @@ RO3 เป็น MMO แบบซีซัน ไม่มีจุดจบ 100
 
 - [[10-Games/Ragnarok-Online-3/05-Builds/Royal-Guard|Royal-Guard]] — หน้ารวมของอาชีพ
 - ⭐ [[10-Games/Ragnarok-Online-3/05-Builds/RG-Tank-แผนเล่น-Lv1|แผนเล่นตั้งแต่ Lv 1]] — สเตตัส แมพ การ์ด อุปกรณ์ ทีละช่วง
+- [[10-Games/Ragnarok-Online-3/05-Builds/RG-Tank-เงิน-ตีบวก-อาชีพเสริม|เงิน ตีบวก อาชีพเสริม]] — หาเงินยังไง ตีช่องไหนก่อน เก็บหรือขายอะไร
 - [[10-Games/Ragnarok-Online-3/05-Builds/RG-Tank-ลำดับอัปสกิล|RG-Tank-ลำดับอัปสกิล]] — ลำดับอัปสำหรับเก็บเวลคนเดียว
 - [[10-Games/Ragnarok-Online-3/05-Builds/RG-Skills|RG-Skills]] — สกิล 50 ตัวพร้อมรูป
 - [[10-Games/Ragnarok-Online-3/05-Builds/RG-Tank-Talent|Talent + Soul Echo]]

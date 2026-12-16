@@ -1,0 +1,64 @@
+---
+type: checklist
+subtype: missables
+game: "Path of Exile 2"
+priority: normal
+version: "1.0 (ข้อมูล ณ 2026-12-13)"
+---
+
+# ⭐ ของถาวรจากเนื้อเรื่อง (28 อย่าง)
+
+> [!info] ไม่ใช่ของพลาดถาวร
+> ทั้งหมดไม่บังคับต่อเนื้อเรื่อง และกลับไปเก็บผ่าน waypoint ได้ · แต่เก็บตอนผ่านสะดวกที่สุด
+> ข้อมูลจาก ConquestCapped (เว็บไกด์) ยังไม่ได้ยืนยันในเกมเอง
+
+## Act 1 (5)
+
+- [ ] **Clearfell** — ฆ่า Beira of the Rotten Pack แล้วใช้ Head of the Winter Wolf → +10% กันความเย็น
+- [ ] **The Hunting Grounds** — ฆ่า Crowbell ในพื้นที่ข้างที่มีลาน → +2 แต้มสกิล
+- [ ] **Freythorn** — เปิด Ritual Altar ให้ครบ ฆ่า King in the Mists แล้วใช้ Gembloom Skull → +30 Spirit
+- [ ] **Ogham Farmlands** — หา Una's Lute ในกระท่อมในหมู่บ้าน เอาไปให้ Una → +2 แต้มสกิล
+- [ ] **Ogham Manor** — อ่าน Psalm of Madness ฆ่า Candlemass แล้วใช้ Candlemass' Essence → +20 Life
+
+## Act 2 (4)
+
+- [ ] **Keth** — ฆ่า Kabala, Constrictor Queen ในหลุมใต้ดิน → +2 แต้มสกิล
+- [ ] **Deshar** — เก็บ Final Letter จากศพ Fallen Dekhara ไปให้ Shambrin → +2 แต้มสกิล
+- [ ] **The Spires of Deshar** — สวดที่ศาล Sisters of Garukhan → +10% กันไฟฟ้า
+- [ ] **The Valley of the Titans** — วาง Sun Clan Relic และ Kabala Clan Relic บน Relic Altar → +1 ช่อง Charm และเลือกโบนัส 1 อย่าง
+
+## Act 3 (5)
+
+- [ ] **Jungle Ruins** — ฆ่า Mighty Silverfist → +2 แต้มสกิล
+- [ ] **Venom Crypts** — เอา Corpse-snake Venom ไปให้ Servi → เลือก 1 จาก 3 (เปลี่ยนได้)
+- [ ] **Azak Bog** — ฆ่า Ignagduk, the Bog Witch แล้วใช้ Gemrot Skull → +30 Spirit
+- [ ] **Jiquani's Machinarium** — เปิดห้อง Blackjaw ด้วย Small Soul Core ฆ่าแล้วใช้ Flame Core → +10% กันไฟ
+- [ ] **Aggorat (อดีต)** — วาง Sacrificial Heart ที่ดรอปจากศัตรู Vaal บนแท่น Blood Sacrifice → +2 แต้มสกิล
+
+## Act 4 (8)
+
+- [ ] **Journey's End** — ฆ่า Omniphobia, Fear Manifest แล้วคุยกับ Tujen → +2 แต้มสกิล
+- [ ] **Halls of the Dead** — ฆ่า Yama the White เข้า Trial of the Ancestors ส่ง Silver Coin ให้ Navali → +2 แต้มสกิล
+- [ ] **Eye of Hinekora** — หา Silent Hall ช่วงท้ายโซน → +5% Mana
+- [ ] **Halls of the Dead** — Test of Strength อันที่ 1 → +5 DEX หรือ +5% กันไฟฟ้า
+- [ ] **Halls of the Dead** — Test of Strength อันที่ 2 → +5 INT หรือ +5% กันความเย็น
+- [ ] **Halls of the Dead** — Test of Strength อันที่ 3 → +5 STR หรือ +5% กันไฟ
+- [ ] **Abandoned Prison** — Goddess of Justice ใน Chapel → ขวดยาฟื้น Life หรือ Mana +30%
+- [ ] **Whakapanu Island** — ฆ่า Great White One เอา Shark Fin ไปให้ Kaimana → เลือก Kaom's Lesson หรือ Rakiata's Lesson
+
+## Act 5–6 (6)
+
+> [!warning]- ⚠️ สปอยล์ชื่อพื้นที่และบอสของ Act 5–6 — กดเปิดเมื่อถึง Act 5
+> **Act 5**
+> - [ ] **The Cisterns** — ทำลาย Roach Nest ที่ Waterwheel แล้วดื่ม Mysterious Vial ที่ Elwynian ให้ใน Hideaway → +5% Life
+> - [ ] **The Grand Arena** — ฆ่า Thrax, Cyclops of Trarthus เก็บ Veronica แล้วรับ Book of Specialisation จาก Cedrus หรือ Elwynian → +2 แต้มสกิล
+> - [ ] **Blighted Crypt** — ทำลาย Heart of the Blight แล้วใช้ Gemcrust Skull → +40 Spirit
+> - [ ] **Den of Pleasure** — ฆ่า Armando, the Showman แล้วอ่าน Book of Specialisation → +2 แต้มสกิล
+>
+> **Act 6**
+> - [ ] **Oriana's Dream** — ฆ่า Oriana, the Fractured → +2 แต้มสกิล
+> - [ ] **The Ziggurat Refuge** — คุยกับ Doryani หลังจบบอสใหญ่ → +2 แต้มสกิล
+
+## รวมที่ได้เมื่อเก็บครบ (คร่าวๆ)
+
+แต้มสกิล +24 · Spirit +100 · กันไฟ/เย็น/ไฟฟ้า อย่างละ +10% ขึ้นไป · Life +20 และ +5%
