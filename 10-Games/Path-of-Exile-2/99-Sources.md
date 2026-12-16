@@ -5,7 +5,7 @@ game: "Path of Exile 2"
 
 # 📖 แหล่งอ้างอิง
 
-> [!caution] เกมเพิ่งออก 1.0 (11 ธ.ค. 2026) · ไกด์ช่วง Early Access หลายส่วนใช้ไม่ได้แล้ว
+> [!caution] เช็กล่าสุด 2026-12-16 · เกมเพิ่งออก 1.0 (11 ธ.ค. 2026) · ไกด์ช่วง Early Access หลายส่วนใช้ไม่ได้แล้ว
 
 | แหล่ง | ใช้ทำอะไร | เวอร์ชัน | เชื่อถือได้? |
 |---|---|---|---|
@@ -17,6 +17,10 @@ game: "Path of Exile 2"
 | [ConquestCapped — Best class](https://conquestcapped.com/guides/path-of-exile-2/best-class/) | อาชีพสำหรับมือใหม่ | 1.0 | ⭐⭐ |
 | [Mobalytics — 1.0 Minion Witch](https://mobalytics.gg/poe-2/builds/p4wnyhof-minion-witch) | บิลด์ Witch | 1.0 (ยังไม่เสร็จ) | ⭐⭐ |
 | [Steam](https://store.steampowered.com/) | สเปก 155 GB · แนะนำ SSD | 1.0 | ⭐⭐⭐ |
+| [poe.ninja — TheWizardxSeadubs](https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/Prec0cious-1317/TheWizardxSeadubs) | build Smith of Kitava Shield Wall ทั้งตัว | ลีก Conquerors of Wraeclast · ดึงเมื่อ 2026-12-16 | ⭐⭐⭐ ดึงจากตัวละครจริงในเกม |
+| [Lundburgerr — [1.0] Shield Wall Smith Leaguestarter](https://mobalytics.gg/poe-2/builds/warrior-league-start-lundburgerr) | แผนเล่นตั้งแต่ Lv 1: สกิล support ไอเทม ลำดับพาสซีฟ Ascendancy ของแน่นอนในแต่ละ Act · รูปสกิลจาก CDN ของเว็บนี้ | 1.0 · อัปเดต 2026-12-15 · ดึงเมื่อ 2026-12-16 | ⭐⭐⭐ ไกด์ Verified บน Mobalytics · ช่วงต้นลีกยังอัปเดตบ่อย บางจุดผู้เขียนบอกเองว่าต้องทดสอบใน 1.0 |
+| [poe.ninja — Warrior ทุก Ascendancy](https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Warbringer&skills=Shield+Wall) | จำนวนคนเล่น สกิลหลัก support ยอดนิยม และตัวเลขตัวละครเลเวลสูงของ Titan / Smith of Kitava / Warbringer | ลีก Conquerors of Wraeclast · ดึงเมื่อ 2026-12-16 | ⭐⭐⭐ ตัวละครจริง · ตัวเลขเปลี่ยนทุกวัน |
+| [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/latest) | คำนวณดาเมจ ค่าป้องกัน · แปลงรหัสพาสซีฟเป็นชื่อ | v0.26.0 (2026-12-14) · tree 1_0 | ⭐⭐⭐ เครื่องมือหลักของคอมมูนิตี้ · บางกลไกคำนวณไม่ได้ (เช่น Spirit ติดลบ) |
 
 ## ข้อมูลที่ขัดกันระหว่างแหล่ง
 

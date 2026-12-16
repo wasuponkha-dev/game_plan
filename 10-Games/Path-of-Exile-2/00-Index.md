@@ -3,25 +3,26 @@ type: game
 title: "Path of Exile 2"
 platform: "PC (Steam) · ลงไดรฟ์ D:"
 genre: "Action RPG (ARPG)"
-status: backlog          # backlog | playing | paused | cleared | 100%
+status: playing          # backlog | playing | paused | cleared | 100%
 completion: 0            # 0-100
 playtime: 0              # ชั่วโมง
-chapter: "ยังไม่เริ่ม"
-started_date: 
+chapter: "Act 1 (Lv 10)"
+started_date: 2026-12-13
 completed_date: 
 rating: 
-version: "1.0 (เปิด 11 ธ.ค. 2026) · ลีก Conquerors of Wraeclast"
+version: "1.0 (Full Release) · ลีก Conquerors of Wraeclast (ข้อมูล ณ 2026-12-16)"
 tags: [game, arpg, poe2]
 ---
 
 # Path of Exile 2 (PoE2)
 
 > [!abstract] เปิดมาอ่านตรงนี้ก่อน
-> **สถานะ:** ยังไม่ติดตั้ง — ใช้พื้นที่ 155 GB ลงไดรฟ์ D: (ว่าง 198 GB)
-> **อาชีพ:** Warrior → Warbringer (สายโล่) → [[10-Games/Path-of-Exile-2/05-Builds/Warbringer-แผนเล่น|แผนเล่น Warbringer]]
-> **ทำต่อ:** ติดตั้งเกม แล้วเริ่ม Warrior · ถ้าจังหวะช้าไม่สนุก ค่อยลอง Witch
-> **⚠️ ระวัง:** ของถาวรระหว่างทาง (แต้มสกิล Spirit ค่ากันธาตุ) → [[10-Games/Path-of-Exile-2/03-Checklists/Missables|Missables]]
-> **แนวเล่น:** คนเดียว ชิวๆ ไม่แข่งกับใคร ค่อยหาของอัปตัวเองไปเรื่อยๆ
+> **สถานะ:** กำลังเล่น · Warrior Lv 10 · Act 1 · ลงเกมไว้ที่ไดรฟ์ D:
+> **Ascendancy:** ยังไม่เลือก (เลือกตอนผ่าน Trial ใน Act 2) · ⚠️ ตัดสินใจระหว่าง 2 แผนด้านล่าง
+> **แผน A — Warbringer:** [[10-Games/Path-of-Exile-2/05-Builds/Warbringer-แผนเล่น|แผนเล่น Warbringer]] · โทเท็ม + Earthquake → Shield Wall
+> **แผน B — Smith of Kitava:** ⭐ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-แผนเล่น-Lv1|แผนเล่น SoK ตั้งแต่ Lv 1]] · [[10-Games/Path-of-Exile-2/05-Builds/WB-Shield-Wall-แผนเล่น-เทียบ-SoK|ตารางเทียบสองสาย]]
+> **ระวัง:** ของถาวรระหว่างทาง → [[10-Games/Path-of-Exile-2/03-Checklists/Missables|Missables]]
+> **แนวเล่น:** คนเดียว ชิวๆ ไม่แข่งกับใคร ค่อยหาของอัปตัวเองไปเรื่อยๆ · ชอบให้ฝูงมอนมึนแล้วระเบิด
 
 ## 🎯 "จบ 100%" ของเกมนี้
 
@@ -42,13 +43,35 @@ tags: [game, arpg, poe2]
 | Ascendancy (แต้มจากเนื้อเรื่อง) | 0 | 4 | 0% |
 | **รวม** | | | **0%** |
 
+## เครื่องมือ
+
+| เครื่องมือ | ที่อยู่ |
+|---|---|
+| Path of Building (PoE2) v0.26.0 แบบ Portable | `E:\Tools\PathOfBuilding-PoE2\` · build เก็บใน `Builds\` |
+| poe.ninja | ดู build ของคนอื่นแยกตามคลาส/สกิล |
+
 ---
 
 ## 🧭 แผนและโน้ต
 
 - [[10-Games/Path-of-Exile-2/02-Roadmap|Roadmap]] — เล่นทีละ Act ทำอะไรบ้าง
 - [[10-Games/Path-of-Exile-2/03-Checklists/Missables|Missables]] — ของถาวรที่ต้องเก็บระหว่างทาง
-- ⭐ [[10-Games/Path-of-Exile-2/05-Builds/Warbringer-แผนเล่น|แผนเล่น Warbringer]] — สกิล ของ ลำดับ Ascendancy ทีละช่วง
+
+**แผน A — Warbringer**
+
+- [[10-Games/Path-of-Exile-2/05-Builds/Warbringer-แผนเล่น|แผนเล่น Warbringer]] — สกิล ของ ลำดับ Ascendancy ทีละช่วง
+
+**แผน B — Smith of Kitava (จาก branch poe2-smith-of-kitava-build)**
+
+- ⭐ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-แผนเล่น-Lv1|แผนเล่นตั้งแต่ Lv 1]] — 8 ช่วงตั้งแต่ Act 1 ถึง Endgame · สกิลพร้อมรูป · ผังลำดับพาสซีฟและ Ascendancy · ของที่ห้ามพลาด
+- 🌳 [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-ลำดับพาสซีฟ|ลำดับกดพาสซีฟทีละแต้ม]] — 149 แต้มตามลำดับ พร้อมรูปและทำแล้วได้อะไร
+- ⚔️ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-คอมโบสกิล|คอมโบสกิลแต่ละช่วง]] — ปุ่มแนะนำ · คอมโบเคลียร์ฝูง · คอมโบสู้บอส ทั้ง 8 ช่วง
+- 🛡️ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-ออฟไอเทม|ออฟไอเทมแนะนำแต่ละช่วง]] — ฐานไอเทม · ออฟที่ต้องหา · ลำดับหาของ ตั้งแต่ Act 1 ถึงของเป้าหมาย
+- ⚖️ [[10-Games/Path-of-Exile-2/05-Builds/WB-Shield-Wall-แผนเล่น-เทียบ-SoK|Warbringer Shield Wall เทียบ Smith of Kitava]] — ทางเลือก Ascendancy อีกตัว · ตารางเทียบ · Ascendancy · พาสซีฟ · คอมโบ · ของ
+- [[10-Games/Path-of-Exile-2/05-Builds/Smith-of-Kitava-Shield-Wall|Smith of Kitava — Shield Wall]] — บิลด์เป้าหมาย Lv 98: ตัวเลข สกิล ไอเทม พาสซีฟ จาก PoB
+
+**อื่นๆ**
+
 - [[10-Games/Path-of-Exile-2/05-Builds/ตัวเลือกอาชีพ|ตัวเลือกอาชีพ]] — Witch สายเรียกผี vs Warrior สายโล่
 - [[10-Games/Path-of-Exile-2/99-Sources|99-Sources]] — แหล่งอ้างอิง
 
