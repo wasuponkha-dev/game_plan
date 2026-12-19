@@ -6,7 +6,7 @@ active: true
 version: "PoE2 1.0 · ไกด์อัปเดต 2026-12-15 · tree PoB 1_0 · ทำเมื่อ 2026-12-16"
 tags: [build, poe2, warrior, passive-tree]
 ---
-
+ 
 # 🌳 ลำดับกดพาสซีฟทีละแต้ม — Smith of Kitava Shield Wall
 
 > [!abstract] วิธีใช้
@@ -79,34 +79,34 @@ tags: [build, poe2, warrior, passive-tree]
 
 ไปหา **The Hooded One** ล้างแถวที่มี ❌ ก่อน แล้วค่อยลงต่อ · แถวที่เขียน "ชุด 1" / "ชุด 2" ให้ลงในโหมดพาสซีฟของชุดอาวุธนั้น
 
-| # | รูป | Node | ลงที่ | ผล | ทำแล้วได้อะไร |
-|---|---|---|---|---|---|
-| ❌ | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Two Handed Damage~~ | หลัก | ดาเมจอาวุธสองมือ +10% | ล้างทิ้ง คืนแต้ม |
-| ❌ | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Two Handed Damage~~ | หลัก | ดาเมจอาวุธสองมือ +10% | ล้างทิ้ง คืนแต้ม |
-| ❌ | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Two Handed Damage~~ | หลัก | ดาเมจอาวุธสองมือ +10% | ล้างทิ้ง คืนแต้ม |
-| ❌ | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Two Handed Damage~~ | หลัก | ดาเมจอาวุธสองมือ +10% | ล้างทิ้ง คืนแต้ม |
-| ❌ | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Singular Purpose~~ | หลัก | ดาเมจอาวุธสองมือ +40% · stun +20% · ตีช้าลง 5% | ล้างทิ้ง คืนแต้ม |
-| 25 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → ตามที่ขาด (ส่วนใหญ่ STR) | หลัก | +5 สเตตัส (เลือกเอง) | ให้พอใส่ gem และของ |
-| 26 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → **DEX** | หลัก | +5 สเตตัส (เลือกเอง) | ให้พอใส่ gem และของ |
-| 27 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/stun2h.webp) | Attack Damage | ชุด 1 | ดาเมจโจมตี +12% | ทางผ่านไป Crushing Verdict · ตีแรงขึ้น |
-| 28 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/stun2h.webp) | Attack Damage | ชุด 1 | ดาเมจโจมตี +12% | ทางผ่านไป Crushing Verdict · ตีแรงขึ้น |
-| 29 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/stun2h.webp) | Attack Damage | ชุด 1 | ดาเมจโจมตี +12% | ทางผ่านไป Crushing Verdict · ตีแรงขึ้น |
-| 30 | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/stun2h.webp) | **Crushing Verdict** ⭐ | ชุด 1 | ดาเมจโจมตี +50% · stun +30% · ตีช้าลง 5% | ดาเมจก้อนใหญ่ แลกความเร็วนิดหน่อย |
-| 31 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp) | Warcry Cooldown Speed | ชุด 2 | cooldown Warcry เร็วขึ้น 10% | ระเบิดกำแพงได้บ่อยขึ้น |
-| 32 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp) | Warcry Cooldown Speed | ชุด 2 | cooldown Warcry เร็วขึ้น 10% | ระเบิดกำแพงได้บ่อยขึ้น |
-| 33 | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp) | **Admonisher** ⭐ | ชุด 2 | Warcry เร็ว +25% · cooldown เร็ว 25% | ระเบิดกำแพงได้บ่อยและไวขึ้น |
-| 34 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → **DEX** | หลัก | +5 สเตตัส (เลือกเอง) | ให้พอใส่ gem และของ |
-| 35 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/attackspeed.webp) | Skill Speed | หลัก | ความเร็วสกิล +3% | ทุกสกิลไวขึ้นนิดหน่อย |
-| 36 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/attackspeed.webp) | Skill Speed | หลัก | ความเร็วสกิล +3% | ทุกสกิลไวขึ้นนิดหน่อย |
-| 37 | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/attackspeed.webp) | **Blood Rush** ⭐ | หลัก | ความเร็วสกิล +6% · ค่ามานา 6% เป็นพลังชีวิต | ทุกอย่างเร็วขึ้น + มานาหมดช้าลง |
-| 38 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/AreaDmgNode.webp) | Area Damage | หลัก | ดาเมจวงของการโจมตี +10% | กำแพงระเบิดแรงขึ้น |
-| 39 | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/AreaDmgNode.webp) | **Reverberating Impact** ⭐ | หลัก | ทำลายเกราะ +25% · วงโจมตี +12% | วงระเบิดใหญ่ขึ้น + เกราะมอนแตกเร็ว |
-| 40 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → **INT** | หลัก | +5 สเตตัส (เลือกเอง) | ให้พอใส่ gem และของ |
-| 41 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp) | Empowered Attack Damage | หลัก | ดาเมจการตีที่ถูก Empower +16% | ตีหลังกด Warcry แรงขึ้น |
-| 42 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp) | Empowered Attack Damage | หลัก | ดาเมจการตีที่ถูก Empower +16% | ตีหลังกด Warcry แรงขึ้น |
-| 43 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp) | Empowered Attack Damage | หลัก | ดาเมจการตีที่ถูก Empower +16% | ตีหลังกด Warcry แรงขึ้น |
-| 44 | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp) | **Vocal Empowerment** ⭐ | ชุด 2 | Warcry Empower การโจมตีเพิ่ม 1 ครั้ง | Warcry ครั้งเดียวได้ตีแรงเพิ่มอีกครั้ง |
-| 45 | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → **INT** | หลัก | +5 สเตตัส (เลือกเอง) | ให้พอใส่ gem และของ |
+| #   | รูป                                                                                                          | Node                                 | ลงที่ | ผล                                             | ทำแล้วได้อะไร                          |
+| --- | ------------------------------------------------------------------------------------------------------------ | ------------------------------------ | ----- | ---------------------------------------------- | -------------------------------------- |
+| ❌   | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Two Handed Damage~~                | หลัก  | ดาเมจอาวุธสองมือ +10%                          | ล้างทิ้ง คืนแต้ม                       |
+| ❌   | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Two Handed Damage~~                | หลัก  | ดาเมจอาวุธสองมือ +10%                          | ล้างทิ้ง คืนแต้ม                       |
+| ❌   | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Two Handed Damage~~                | หลัก  | ดาเมจอาวุธสองมือ +10%                          | ล้างทิ้ง คืนแต้ม                       |
+| ❌   | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Two Handed Damage~~                | หลัก  | ดาเมจอาวุธสองมือ +10%                          | ล้างทิ้ง คืนแต้ม                       |
+| ❌   | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/2handeddamage.webp) | ~~Singular Purpose~~                 | หลัก  | ดาเมจอาวุธสองมือ +40% · stun +20% · ตีช้าลง 5% | ล้างทิ้ง คืนแต้ม                       |
+| 25  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → ตามที่ขาด (ส่วนใหญ่ STR) | หลัก  | +5 สเตตัส (เลือกเอง)                           | ให้พอใส่ gem และของ                    |
+| 26  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → **DEX**                  | หลัก  | +5 สเตตัส (เลือกเอง)                           | ให้พอใส่ gem และของ                    |
+| 27  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/stun2h.webp)        | Attack Damage                        | ชุด 1 | ดาเมจโจมตี +12%                                | ทางผ่านไป Crushing Verdict · ตีแรงขึ้น |
+| 28  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/stun2h.webp)        | Attack Damage                        | ชุด 1 | ดาเมจโจมตี +12%                                | ทางผ่านไป Crushing Verdict · ตีแรงขึ้น |
+| 29  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/stun2h.webp)        | Attack Damage                        | ชุด 1 | ดาเมจโจมตี +12%                                | ทางผ่านไป Crushing Verdict · ตีแรงขึ้น |
+| 30  | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/stun2h.webp)        | **Crushing Verdict** ⭐               | ชุด 1 | ดาเมจโจมตี +50% · stun +30% · ตีช้าลง 5%       | ดาเมจก้อนใหญ่ แลกความเร็วนิดหน่อย      |
+| 31  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp)  | Warcry Cooldown Speed                | ชุด 2 | cooldown Warcry เร็วขึ้น 10%                   | ระเบิดกำแพงได้บ่อยขึ้น                 |
+| 32  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp)  | Warcry Cooldown Speed                | ชุด 2 | cooldown Warcry เร็วขึ้น 10%                   | ระเบิดกำแพงได้บ่อยขึ้น                 |
+| 33  | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp)  | **Admonisher** ⭐                     | ชุด 2 | Warcry เร็ว +25% · cooldown เร็ว 25%           | ระเบิดกำแพงได้บ่อยและไวขึ้น            |
+| 34  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → **DEX**                  | หลัก  | +5 สเตตัส (เลือกเอง)                           | ให้พอใส่ gem และของ                    |
+| 35  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/attackspeed.webp)   | Skill Speed                          | หลัก  | ความเร็วสกิล +3%                               | ทุกสกิลไวขึ้นนิดหน่อย                  |
+| 36  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/attackspeed.webp)   | Skill Speed                          | หลัก  | ความเร็วสกิล +3%                               | ทุกสกิลไวขึ้นนิดหน่อย                  |
+| 37  | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/attackspeed.webp)   | **Blood Rush** ⭐                     | หลัก  | ความเร็วสกิล +6% · ค่ามานา 6% เป็นพลังชีวิต    | ทุกอย่างเร็วขึ้น + มานาหมดช้าลง        |
+| 38  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/AreaDmgNode.webp)   | Area Damage                          | หลัก  | ดาเมจวงของการโจมตี +10%                        | กำแพงระเบิดแรงขึ้น                     |
+| 39  | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/AreaDmgNode.webp)   | **Reverberating Impact** ⭐           | หลัก  | ทำลายเกราะ +25% · วงโจมตี +12%                 | วงระเบิดใหญ่ขึ้น + เกราะมอนแตกเร็ว     |
+| 40  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → **INT**                  | หลัก  | +5 สเตตัส (เลือกเอง)                           | ให้พอใส่ gem และของ                    |
+| 41  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp)  | Empowered Attack Damage              | หลัก  | ดาเมจการตีที่ถูก Empower +16%                  | ตีหลังกด Warcry แรงขึ้น                |
+| 42  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp)  | Empowered Attack Damage              | หลัก  | ดาเมจการตีที่ถูก Empower +16%                  | ตีหลังกด Warcry แรงขึ้น                |
+| 43  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp)  | Empowered Attack Damage              | หลัก  | ดาเมจการตีที่ถูก Empower +16%                  | ตีหลังกด Warcry แรงขึ้น                |
+| 44  | ![\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/WarCryEffect.webp)  | **Vocal Empowerment** ⭐              | ชุด 2 | Warcry Empower การโจมตีเพิ่ม 1 ครั้ง           | Warcry ครั้งเดียวได้ตีแรงเพิ่มอีกครั้ง |
+| 45  | ![\|28](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/plusattribute.webp) | Attribute → **INT**                  | หลัก  | +5 สเตตัส (เลือกเอง)                           | ให้พอใส่ gem และของ                    |
 
 **รวมช่วงนี้:** ลงใหม่ 21 แต้ม · ล้าง 5 แต้ม
 

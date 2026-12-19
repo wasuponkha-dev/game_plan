@@ -40,10 +40,10 @@ tags: [build, poe2, warrior, combo]
 
 | ปุ่ม | รูป | สกิล | ทำแล้วได้อะไร |
 |---|---|---|---|
-| เมาส์ซ้าย | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteboneshatter.webp) | Boneshatter | ปุ่มที่กดบ่อยสุด ไว้ตามเก็บมอนที่ใกล้มึน |
-| เมาส์ขวา | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutedoubleslam.webp) | Rolling Slam (Lv 1) | เปิดฉาก ปั๊มแถบมึน + กลิ้งเข้าฝูง |
-| เมาส์กลาง | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/onehandmacedefaultskill.webp) | Mace Strike | ตีบอส/rare ตัวเดียว |
-| Q | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteinfernalcry.webp) | Infernal Cry | Empower + มอนตายระเบิดไฟ |
+| เมาส์ซ้าย | ![[poe2-boneshatter.png\|28]] | Boneshatter | ปุ่มที่กดบ่อยสุด ไว้ตามเก็บมอนที่ใกล้มึน |
+| เมาส์ขวา | ![[poe2-rolling-slam.png\|28]] | Rolling Slam (Lv 1) | เปิดฉาก ปั๊มแถบมึน + กลิ้งเข้าฝูง |
+| เมาส์กลาง | ![[poe2-mace-strike.png\|28]] | Mace Strike | ตีบอส/rare ตัวเดียว |
+| Q | ![[poe2-infernal-cry.png\|28]] | Infernal Cry | Empower + มอนตายระเบิดไฟ |
 | W | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistinsultingcry.webp) | Intimidate | Empower ให้ตีแล้วปล่อยคลื่นกระแทก |
 | E | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/sorceressfrostbomb.webp) | Frost Bomb | ลดค่าต้านทานธาตุมอนก่อนสู้บอส |
 | R | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/heraldofashskill.webp) | Herald of Ash | เปิดค้างไว้ (ใช้ Spirit) ไม่ต้องกดซ้ำ |
@@ -80,7 +80,7 @@ tags: [build, poe2, warrior, combo]
 
 | ปุ่ม | รูป | สกิล | ทำแล้วได้อะไร |
 |---|---|---|---|
-| เมาส์กลาง | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteperfectstrike.webp) | Perfect Strike (แทน Mace Strike) | ดาเมจบอสหลัก **กดค้าง ปล่อยตรงจังหวะ** |
+| เมาส์กลาง | ![[poe2-perfect-strike.png\|28]] | Perfect Strike (แทน Mace Strike) | ดาเมจบอสหลัก **กดค้าง ปล่อยตรงจังหวะ** |
 | Q / W | | Infernal Cry / Intimidate + **Raging Cry** | ตะโกนแล้ว**ได้ Rage** → ดาเมจเพิ่ม |
 | T | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowdarkwhispers.webp) | Whispers of the Damned (ถ้ามี Dagger) | Empower ให้ตีติดดาเมจเคออสเพิ่ม |
 
@@ -110,11 +110,11 @@ tags: [build, poe2, warrior, combo]
 | ปุ่ม | รูป | สกิล | ชุดอาวุธ | ทำแล้วได้อะไร |
 |---|---|---|---|---|
 | เมาส์ซ้าย | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldwall.webp) | **Shield Wall** | 1 | สร้างกำแพง ปุ่มหลักที่กดรัวที่สุด |
-| เมาส์ขวา | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldcharge.webp) | Shield Charge (กดค้าง) | 1 | พุ่งชนฝูง **ทำกำแพงแตก** + บล็อกทุกการโจมตีระหว่างพุ่ง |
+| เมาส์ขวา | ![[poe2-shield-charge.png\|28]] | Shield Charge (กดค้าง) | 1 | พุ่งชนฝูง **ทำกำแพงแตก** + บล็อกทุกการโจมตีระหว่างพุ่ง |
 | เมาส์กลาง | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteleapslam.webp) | Leap Slam | 1 | เดินทาง + เป็น Slam **ทำกำแพงแตก**ได้ |
-| Q | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteinfernalcry.webp) | Infernal Cry | 2 | ทำกำแพงแตก + Empower + Rage |
+| Q | ![[poe2-infernal-cry.png\|28]] | Infernal Cry | 2 | ทำกำแพงแตก + Empower + Rage |
 | W | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistinsultingcry.webp) | Intimidate | 2 | ทำกำแพงแตก + Empower คลื่นกระแทก |
-| E | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshockwavetotem.webp) | Shockwave Totem | 1 | วางข้างบอส ทุบพื้นซ้ำๆ |
+| E | ![[poe2-shockwave-totem.png\|28]] | Shockwave Totem | 1 | วางข้างบอส ทุบพื้นซ้ำๆ |
 | T | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowdarkwhispers.webp) | Whispers of the Damned | 2 | ทำกำแพงแตก + ดาเมจเคออส (ถ้ามี Dagger) |
 | R | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/heraldofashskill.webp) | Herald of Ash | — | เปิดค้าง |
 
@@ -213,7 +213,7 @@ Fortifying Cry ใส่ **Enraged Warcry I** → จ่าย Rage แทนร
 |---|---|---|---|
 | E หรือ Ctrl+Q | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutesunder.webp) | **Sunder** | ตีบอสที่เกราะแตกหมด → Sundered Armour |
 | Ctrl+R | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutescavengedplating.webp) | Scavenged Plating | เปิดค้าง · ทำลายเกราะมอนหมด → ได้เกราะ + Thorns |
-| เมาส์ขวา | ![\|28](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldcharge.webp) | Shield Charge + **Rage III** | พุ่งชนแล้ว**ได้ Rage** → จ่าย Fortifying Cry ต่อ |
+| เมาส์ขวา | ![[poe2-shield-charge.png\|28]] | Shield Charge + **Rage III** | พุ่งชนแล้ว**ได้ Rage** → จ่าย Fortifying Cry ต่อ |
 
 ### คอมโบเคลียร์ฝูง
 

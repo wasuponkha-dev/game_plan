@@ -63,14 +63,14 @@ version: "1.0 (ข้อมูล ณ 2026-12-13)"
 
 | ลำดับ | ได้จาก | รูป | สกิล | ปุ่ม | รูป | Support |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0 | เริ่มเกม | ![Mace Strike\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/onehandmacedefaultskill.webp) | [Mace Strike](https://poe2db.tw/us/Mace_Strike) | X | ![Rage I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/ragesupport.webp) | Rage I |
-| 1 | หีบในช่วงสอน | ![Rolling Slam\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutedoubleslam.webp) | [Rolling Slam](https://poe2db.tw/us/Rolling_Slam) | Y ✅ | ![Rapid Attacks I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/fasterattack.webp) | Rapid Attacks I |
-| 2 | รางวัลเควสใน Clearfell | ![Earthquake\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteearthquake.webp) | [Earthquake](https://poe2db.tw/us/Earthquake) | RB | ![Magnified Area I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/increasedareaofeffectsupport.webp) | Magnified Area I |
-| 3 | เจมเม็ดถัดไป | ![Boneshatter\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteboneshatter.webp) | [Boneshatter](https://poe2db.tw/us/Boneshatter) | RT | ![Impact Shockwave\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/impactshockwavesupport.webp) | Impact Shockwave |
-| 4 | เจมเลเวล 3 เม็ดแรก | ![Shockwave Totem\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshockwavetotem.webp) | [Shockwave Totem](https://poe2db.tw/us/Shockwave_Totem) | LB | ![Prolonged Duration I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/moredurationsupport.webp) | Prolonged Duration I |
+| 0 | เริ่มเกม | ![[poe2-mace-strike.png\|40]] | [Mace Strike](https://poe2db.tw/us/Mace_Strike) | X | ![Rage I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/ragesupport.webp) | Rage I |
+| 1 | หีบในช่วงสอน | ![[poe2-rolling-slam.png\|40]] | [Rolling Slam](https://poe2db.tw/us/Rolling_Slam) | Y ✅ | ![Rapid Attacks I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/fasterattack.webp) | Rapid Attacks I |
+| 2 | รางวัลเควสใน Clearfell | ![[poe2-earthquake.png\|40]] | [Earthquake](https://poe2db.tw/us/Earthquake) | RB | ![Magnified Area I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/increasedareaofeffectsupport.webp) | Magnified Area I |
+| 3 | เจมเม็ดถัดไป | ![[poe2-boneshatter.png\|40]] | [Boneshatter](https://poe2db.tw/us/Boneshatter) | RT | ![Impact Shockwave\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/impactshockwavesupport.webp) | Impact Shockwave |
+| 4 | เจมเลเวล 3 เม็ดแรก | ![[poe2-shockwave-totem.png\|40]] | [Shockwave Totem](https://poe2db.tw/us/Shockwave_Totem) | LB | ![Prolonged Duration I\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/moredurationsupport.webp) | Prolonged Duration I |
 
 - **Spirit gem** (Freythorn ฆ่า King in the Mists): ![War Banner\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warbannerskill.webp) War Banner หรือ ![Herald of Ash\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/heraldofashskill.webp) Herald of Ash
-- ![Raise Shield\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldblock.webp) **Raise Shield** (B) ยกโล่รับท่าหนัก
+- ![[poe2-raise-shield.png|32]] **Raise Shield** (B) ยกโล่รับท่าหนัก
 - **ได้เจมเลเวลใหม่ อัป Shockwave Totem ก่อนเสมอ** รองลงมาคือ Earthquake
 - เจอ support เลเวล 2 แล้ว เปลี่ยนบน Earthquake เป็น ![Close Combat\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/support/4k/closecombatsupport.webp) **Close Combat**
 
@@ -111,7 +111,7 @@ version: "1.0 (ข้อมูล ณ 2026-12-13)"
 
 ### สกิลตอนเปลี่ยนเป็น Shield Wall (Lv 22)
 
-![Shield Wall\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldwall.webp) [Shield Wall](https://poe2db.tw/us/Shield_Wall) ![Fortifying Cry\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warriorshieldingcry.webp) [Fortifying Cry](https://poe2db.tw/us/Fortifying_Cry) ![Infernal Cry\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteinfernalcry.webp) [Infernal Cry](https://poe2db.tw/us/Infernal_Cry) ![Sunder\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutesunder.webp) [Sunder](https://poe2db.tw/us/Sunder) ![Leap Slam\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteleapslam.webp) [Leap Slam](https://poe2db.tw/us/Leap_Slam) ![Shield Charge\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldcharge.webp) [Shield Charge](https://poe2db.tw/us/Shield_Charge)
+![Shield Wall\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldwall.webp) [Shield Wall](https://poe2db.tw/us/Shield_Wall) ![Fortifying Cry\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warriorshieldingcry.webp) [Fortifying Cry](https://poe2db.tw/us/Fortifying_Cry) ![[poe2-infernal-cry.png|40]] [Infernal Cry](https://poe2db.tw/us/Infernal_Cry) ![Sunder\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutesunder.webp) [Sunder](https://poe2db.tw/us/Sunder) ![Leap Slam\|40](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteleapslam.webp) [Leap Slam](https://poe2db.tw/us/Leap_Slam) ![[poe2-shield-charge.png|40]] [Shield Charge](https://poe2db.tw/us/Shield_Charge)
 
 ## ⚔️ วิธีสู้
 

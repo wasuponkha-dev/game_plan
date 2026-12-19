@@ -46,7 +46,7 @@ tags: [build, poe2, warrior, warbringer, compare]
 
 | # | ช่วง | รูป | เกิดอะไรขึ้น | ทำแล้วได้อะไร |
 |---|---|---|---|---|
-| 1 | **Act 1–2**<br>Lv 1–21 | ![Rolling Slam\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutedoubleslam.webp) ![Boneshatter\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteboneshatter.webp) ![Earthquake\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteearthquake.webp) ![Shockwave Totem\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshockwavetotem.webp) | Rolling Slam + Boneshatter · ไกด์ Warbringer เพิ่ม **Earthquake + Shockwave Totem** | โทเท็มทุบพื้นขรุขระจาก Earthquake ดาเมจคูณหลายเท่า เล่นปลอดภัย |
+| 1 | **Act 1–2**<br>Lv 1–21 | ![[poe2-rolling-slam.png\|36]] ![[poe2-boneshatter.png\|36]] ![[poe2-earthquake.png\|36]] ![[poe2-shockwave-totem.png\|36]] | Rolling Slam + Boneshatter · ไกด์ Warbringer เพิ่ม **Earthquake + Shockwave Totem** | โทเท็มทุบพื้นขรุขระจาก Earthquake ดาเมจคูณหลายเท่า เล่นปลอดภัย |
 | 2 | ⭐ **Lv 22**<br>Ascend 1 | ![Shield Wall\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldwall.webp) ![Answered Call\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/Warbringer/WarbringerTotemsDefendedByAncestors.webp) | เปลี่ยนเป็น **Shield Wall** · Ascend 1: **Answered Call** | โทเท็มเพิ่ม 1 + วางโทเท็มแล้วได้วิญญาณบรรพบุรุษมาช่วยสู้ |
 | 3 | **Act 3** | ![Fortifying Cry\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warriorshieldingcry.webp) ![Warcaller's Bellow\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/Warbringer/WarbringerWarcryExplodesCorpses.webp) | ได้ Fortifying Cry → ล้าง Answered Call → **Warcaller's Bellow** | **Warcry ไม่ติด cooldown** ระเบิดกำแพงรัวๆ + ระเบิดศพ |
 | 4 | **Ascend 3** | ![Anvil's Weight\|36](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DArt/SkillIcons/passives/Warbringer/WarbringerBreakEnemyArmour.webp) | **Anvil's Weight** | ทุกการตี**ทำลายเกราะ** · Sunder ใช้ได้เต็มที่ |
@@ -89,9 +89,9 @@ tags: [build, poe2, warrior, warbringer, compare]
 |---|---|---|---|
 | ![\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldwall.webp) | **Shield Wall** | ดาเมจหลัก | วางกำแพง · ดาเมจมาจากเกราะบนโล่ |
 | ![\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/warriorshieldingcry.webp) | **Fortifying Cry** | ระเบิดกำแพง | Guard + Shield Wave |
-| ![\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteinfernalcry.webp) | **Infernal Cry** | ระเบิดกำแพง | Empower + มอนตายระเบิดไฟ |
+| ![[poe2-infernal-cry.png\|32]] | **Infernal Cry** | ระเบิดกำแพง | Empower + มอนตายระเบิดไฟ |
 | ![\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/brutesunder.webp) | **Sunder** | ปิดบอส | ตีบอสที่เกราะแตกหมด |
-| ![\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteleapslam.webp) ![\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldcharge.webp) | Leap Slam · Shield Charge | เคลื่อนที่ + ระเบิดกำแพง | |
+| ![\|32](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteleapslam.webp) ![[poe2-shield-charge.png\|32]] | Leap Slam · Shield Charge | เคลื่อนที่ + ระเบิดกำแพง | |
 | War Banner (ไม่มีรูป) | War Banner | บัฟ | วางธงเมื่อ Glory เต็ม → ดาเมจเพิ่ม |
 
 > [!tip] ไกด์: อัปเลเวล gem ก่อน — Shield Wall · Fortifying Cry · Sunder

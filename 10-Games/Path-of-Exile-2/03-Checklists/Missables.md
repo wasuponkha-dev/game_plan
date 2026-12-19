@@ -14,10 +14,10 @@ version: "1.0 (ข้อมูล ณ 2026-12-13)"
 
 ## Act 1 (5)
 
-- [ ] **Clearfell** — ฆ่า Beira of the Rotten Pack แล้วใช้ Head of the Winter Wolf → +10% กันความเย็น
-- [ ] **The Hunting Grounds** — ฆ่า Crowbell ในพื้นที่ข้างที่มีลาน → +2 แต้มสกิล
-- [ ] **Freythorn** — เปิด Ritual Altar ให้ครบ ฆ่า King in the Mists แล้วใช้ Gembloom Skull → +30 Spirit
-- [ ] **Ogham Farmlands** — หา Una's Lute ในกระท่อมในหมู่บ้าน เอาไปให้ Una → +2 แต้มสกิล
+- [x] **Clearfell** — ฆ่า Beira of the Rotten Pack แล้วใช้ Head of the Winter Wolf → +10% กันความเย็น
+- [x] **The Hunting Grounds** — ฆ่า Crowbell ในพื้นที่ข้างที่มีลาน → +2 แต้มสกิล
+- [x] **Freythorn** — เปิด Ritual Altar ให้ครบ ฆ่า King in the Mists แล้วใช้ Gembloom Skull → +30 Spirit
+- [x] **Ogham Farmlands** — หา Una's Lute ในกระท่อมในหมู่บ้าน เอาไปให้ Una → +2 แต้มสกิล
 - [ ] **Ogham Manor** — อ่าน Psalm of Madness ฆ่า Candlemass แล้วใช้ Candlemass' Essence → +20 Life
 
 ## Act 2 (4)
