@@ -4,9 +4,9 @@ title: "Path of Exile 2"
 platform: "PC (Steam) · ลงไดรฟ์ D:"
 genre: "Action RPG (ARPG)"
 status: playing          # backlog | playing | paused | cleared | 100%
-completion: 13           # 0-100
+completion: 18           # 0-100
 playtime: 0              # ชั่วโมง
-chapter: "Act 2 (Lv 22) · กำลังทำ Trial of the Sekhemas"
+chapter: "Act 2 (Lv 22) · Ascend 1 แล้ว · เปลี่ยนเป็น Shield Wall"
 started_date: 2026-12-13
 completed_date: 
 rating: 
@@ -17,8 +17,8 @@ tags: [game, arpg, poe2]
 # Path of Exile 2 (PoE2)
 
 > [!abstract] เปิดมาอ่านตรงนี้ก่อน
-> **สถานะ:** กำลังเล่น · Warrior Lv 22 · Act 2 · ถือ Trephina · แต้มพาสซีฟ 23 + แต้มชุดอาวุธ 2 · ลงเกมไว้ที่ไดรฟ์ D:
-> **Ascendancy:** ✅ เลือก **Smith of Kitava** (ตัดสินใจ 2026-12-19 ตอนเข้า Act 2) · จะได้ตอนผ่าน Trial of the Sekhemas ใน Act 2
+> **สถานะ:** กำลังเล่น · Warrior Lv 22 · Act 2 · ท่าหลัก **Shield Wall** (DPS 296) · Herald of Ash เปิดแล้ว · ลงเกมไว้ที่ไดรฟ์ D:
+> **Ascendancy:** ✅ **Smith of Kitava** (Ascend 1 · 2026-12-20) · Smith's Masterwork + **Tantalum Alloy** + **Molten Symbol** · ⚠️ ต้องใส่เสื้อเกราะสีขาว
 > **แผนสำรอง — Warbringer:** [[10-Games/Path-of-Exile-2/05-Builds/Warbringer-แผนเล่น|แผนเล่น Warbringer]] · โทเท็ม + Earthquake → Shield Wall
 > **แผนหลัก — Smith of Kitava:** ⭐ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-แผนเล่น-Lv1|แผนเล่น SoK ตั้งแต่ Lv 1]] · [[10-Games/Path-of-Exile-2/05-Builds/WB-Shield-Wall-แผนเล่น-เทียบ-SoK|ตารางเทียบสองสาย]]
 > **ระวัง:** ของถาวรระหว่างทาง → [[10-Games/Path-of-Exile-2/03-Checklists/Missables|Missables]]
@@ -40,8 +40,8 @@ tags: [game, arpg, poe2]
 |---|---|---|---|
 | เนื้อเรื่อง (Act) | 1 | 6 | 17% |
 | ของถาวรจากเนื้อเรื่อง | 4 | 28 | 14% |
-| Ascendancy (แต้มจากเนื้อเรื่อง) | 0 | 4 | 0% |
-| **รวม** | 5 | 38 | **13%** |
+| Ascendancy (แต้มจากเนื้อเรื่อง) | 2 | 4 | 50% |
+| **รวม** | 7 | 38 | **18%** |
 
 ## เครื่องมือ
 

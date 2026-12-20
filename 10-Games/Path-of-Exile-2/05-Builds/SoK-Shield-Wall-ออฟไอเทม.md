@@ -48,10 +48,10 @@ tags: [build, poe2, warrior, gear]
 
 ## 2️⃣ Act 2 ก่อน Lv 22
 
-| ช่อง | รูป | ฐาน | ออฟที่ต้องหา | ทำแล้วได้อะไร |
-|---|---|---|---|---|
-| อาวุธ (สองมือ) | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Basetypes/2HMace04.webp) | Studded Greatclub (ซื้อร้าน) | **% Physical Damage** (ไกด์ได้ 50%) | ใช้จนถึง Lv 22 · ร้านเปลี่ยนของทุกเลเวล กลับเมืองแล้วเช็กร้าน |
-| โล่ (เตรียมไว้) | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Shields/Tower05.webp) | Effigial Tower Shield สีฟ้า | **+เกราะแบบตัวเลข (flat Armour)** สูงที่สุด | พอถึง Lv 22 ดาเมจ Shield Wall เริ่มจากตรงนี้ |
+| ช่อง            | รูป                                                                                                                                 | ฐาน                          | ออฟที่ต้องหา                                | ทำแล้วได้อะไร                                                 |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------- | ------------------------------------------------------------- |
+| อาวุธ (สองมือ)  | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/TwoHandWeapons/TwoHandMaces/Basetypes/2HMace04.webp) | Studded Greatclub (ซื้อร้าน) | **% Physical Damage** (ไกด์ได้ 50%)         | ใช้จนถึง Lv 22 · ร้านเปลี่ยนของทุกเลเวล กลับเมืองแล้วเช็กร้าน |
+| โล่ (เตรียมไว้) | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Shields/Tower05.webp)                                | Effigial Tower Shield สีฟ้า  | **+เกราะแบบตัวเลข (flat Armour)** สูงที่สุด | พอถึง Lv 22 ดาเมจ Shield Wall เริ่มจากตรงนี้                  |
 
 **วิธีทำโล่ (ตามไกด์):**
 - [ ] โล่ที่เจอ → Orb of Transmutation + Orb of Augmentation หา flat Armour
@@ -65,13 +65,13 @@ tags: [build, poe2, warrior, gear]
 
 ลำดับหาของ (ไกด์): เสื้อ → อาวุธ → แหวน → ถุงมือ → โล่
 
-| ช่อง | รูป | ฐาน | ออฟที่ต้องหา | ทำแล้วได้อะไร |
-|---|---|---|---|---|
-| อาวุธ | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace05.webp) | Warpick (คทามือเดียว) | **+1 Lv Melee Skills** | Shield Wall เลเวล +1 · ตัวอาวุธเองแทบไม่สำคัญ |
-| โล่ | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Shields/Tower05.webp) | Effigial Tower Shield | **+57 Armour** · rune: Lesser Iron Rune | ดาเมจ Shield Wall + ถึกขึ้น · ไกด์บอกว่าตอนนี้**เกราะโล่ 150 ขึ้นไป**ถือว่าดี |
-| เสื้อ | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp) | Iron Cuirass (**สีขาว**) | — | ใส่หลัง Ascend 1 · ได้ mod จาก Ascendancy แทน |
-| ถุงมือ | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr02.webp) | Riveted Mitts | **+1 Lv Melee Skills** · ตีเร็ว 5% · ดาเมจสายฟ้ากับการโจมตี | Shield Wall เลเวลขึ้นอีก 1 + วางกำแพงไวขึ้น |
-| แหวน | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Rings/Basetypes/RubyRing.webp) | Ruby Ring | ดาเมจสายฟ้ากับการโจมตี | ดาเมจเสริมนิดหน่อย · ฐาน Ruby ให้ต้านทานไฟ |
+| ช่อง   | รูป                                                                                                                                 | ฐาน                      | ออฟที่ต้องหา                                                | ทำแล้วได้อะไร                                                                 |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | ----------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| อาวุธ  | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Weapons/OneHandWeapons/OneHandMaces/Basetypes/1HMace05.webp) | Warpick (คทามือเดียว)    | **+1 Lv Melee Skills**                                      | Shield Wall เลเวล +1 · ตัวอาวุธเองแทบไม่สำคัญ                                 |
+| โล่    | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Offhand/Shields/Tower05.webp)                                | Effigial Tower Shield    | **+57 Armour** · rune: Lesser Iron Rune                     | ดาเมจ Shield Wall + ถึกขึ้น · ไกด์บอกว่าตอนนี้**เกราะโล่ 150 ขึ้นไป**ถือว่าดี |
+| เสื้อ  | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Armours/BodyArmours/Basetypes/BodyStr03.webp)                | Iron Cuirass (**สีขาว**) | —                                                           | ใส่หลัง Ascend 1 · ได้ mod จาก Ascendancy แทน                                 |
+| ถุงมือ | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Armours/Gloves/Basetypes/GlovesStr02.webp)                   | Riveted Mitts            | **+1 Lv Melee Skills** · ตีเร็ว 5% · ดาเมจสายฟ้ากับการโจมตี | Shield Wall เลเวลขึ้นอีก 1 + วางกำแพงไวขึ้น                                   |
+| แหวน   | ![\|32](https://cdn.mobalytics.gg/assets/poe-2/images/game/Art/2DItems/Rings/Basetypes/RubyRing.webp)                               | Ruby Ring                | ดาเมจสายฟ้ากับการโจมตี                                      | ดาเมจเสริมนิดหน่อย · ฐาน Ruby ให้ต้านทานไฟ                                    |
 
 ---
 
