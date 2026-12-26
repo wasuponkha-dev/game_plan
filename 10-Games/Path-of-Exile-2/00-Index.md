@@ -4,9 +4,9 @@ title: "Path of Exile 2"
 platform: "PC (Steam) · ลงไดรฟ์ D:"
 genre: "Action RPG (ARPG)"
 status: playing          # backlog | playing | paused | cleared | 100%
-completion: 18           # 0-100
+completion: 37           # 0-100
 playtime: 0              # ชั่วโมง
-chapter: "Act 2 (Lv 22) · Ascend 1 แล้ว · เปลี่ยนเป็น Shield Wall"
+chapter: "Act 3 (Lv 46) · ทำ Azak Bog · Jiquani's Machinarium แล้ว"
 started_date: 2026-12-13
 completed_date: 
 rating: 
@@ -17,8 +17,9 @@ tags: [game, arpg, poe2]
 # Path of Exile 2 (PoE2)
 
 > [!abstract] เปิดมาอ่านตรงนี้ก่อน
-> **สถานะ:** กำลังเล่น · Warrior Lv 22 · Act 2 · ท่าหลัก **Shield Wall** (DPS 296) · Herald of Ash เปิดแล้ว · ลงเกมไว้ที่ไดรฟ์ D:
-> **Ascendancy:** ✅ **Smith of Kitava** (Ascend 1 · 2026-12-20) · Smith's Masterwork + **Tantalum Alloy** + **Molten Symbol** · ⚠️ ต้องใส่เสื้อเกราะสีขาว
+> **สถานะ:** กำลังเล่น · Warrior **Lv 46** · **Act 3** · ท่าหลัก **Shield Wall** Lv 10 คุณภาพ 20% · Spirit 60/60 (Herald of Ash + Overwhelming Presence) · ลงเกมไว้ที่ไดรฟ์ D: → [[10-Games/Path-of-Exile-2/06-Sessions/2026-12-26|บันทึก 2026-12-26]]
+> **ต้านทาน (หลังโดนหัก Act 3 · คำนวณจากของ 2026-12-26):** ไฟ ~81 · น้ำแข็ง ~90 · สายฟ้า ~93 (เพดาน 75 ครบ) · เคออส 0 · พลังชีวิต ~1,000+
+> **Ascendancy (4/8):** ✅ **Smith of Kitava** · Ascend 1 (2026-12-20): **Tantalum Alloy** + **Molten Symbol** · Ascend 2 (2026-12-25): **Kitavan Engraving** + **Flowing Metal** · ⚠️ ต้องใส่เสื้อเกราะสีขาว (ตอนนี้ Juggernaut Plate)
 > **แผนสำรอง — Warbringer:** [[10-Games/Path-of-Exile-2/05-Builds/Warbringer-แผนเล่น|แผนเล่น Warbringer]] · โทเท็ม + Earthquake → Shield Wall
 > **แผนหลัก — Smith of Kitava:** ⭐ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-แผนเล่น-Lv1|แผนเล่น SoK ตั้งแต่ Lv 1]] · [[10-Games/Path-of-Exile-2/05-Builds/WB-Shield-Wall-แผนเล่น-เทียบ-SoK|ตารางเทียบสองสาย]]
 > **ระวัง:** ของถาวรระหว่างทาง → [[10-Games/Path-of-Exile-2/03-Checklists/Missables|Missables]]
@@ -30,7 +31,7 @@ tags: [game, arpg, poe2]
 
 - [ ] จบเนื้อเรื่องครบ 6 Act
 - [ ] เก็บของถาวรจากเนื้อเรื่องครบ 28 อย่าง
-- [ ] ได้ Ascendancy 4 แต้มแรก (จาก Trial ใน Act 2 และ Act 3)
+- [x] ได้ Ascendancy 4 แต้มแรก (จาก Trial ใน Act 2 และ Act 3) · 2026-12-25
 
 **endgame ไม่นับ** — จบ Act 6 แล้วค่อยตัดสินใจว่าอยากเล่นต่อไหม
 
@@ -38,10 +39,10 @@ tags: [game, arpg, poe2]
 
 | หมวด | ได้แล้ว | ทั้งหมด | % |
 |---|---|---|---|
-| เนื้อเรื่อง (Act) | 1 | 6 | 17% |
-| ของถาวรจากเนื้อเรื่อง | 4 | 28 | 14% |
-| Ascendancy (แต้มจากเนื้อเรื่อง) | 2 | 4 | 50% |
-| **รวม** | 7 | 38 | **18%** |
+| เนื้อเรื่อง (Act) | 2 | 6 | 33% |
+| ของถาวรจากเนื้อเรื่อง | 8 | 28 | 29% |
+| Ascendancy (แต้มจากเนื้อเรื่อง) | 4 | 4 | 100% |
+| **รวม** | 14 | 38 | **37%** |
 
 ## เครื่องมือ
 

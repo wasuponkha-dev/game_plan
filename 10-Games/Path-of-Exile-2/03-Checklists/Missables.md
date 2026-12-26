@@ -24,15 +24,15 @@ version: "1.0 (ข้อมูล ณ 2026-12-13)"
 
 - [ ] **Keth** — ฆ่า Kabala, Constrictor Queen ในหลุมใต้ดิน → +2 แต้มสกิล
 - [ ] **Deshar** — เก็บ Final Letter จากศพ Fallen Dekhara ไปให้ Shambrin → +2 แต้มสกิล
-- [ ] **The Spires of Deshar** — สวดที่ศาล Sisters of Garukhan → +10% กันไฟฟ้า
-- [ ] **The Valley of the Titans** — วาง Sun Clan Relic และ Kabala Clan Relic บน Relic Altar → +1 ช่อง Charm และเลือกโบนัส 1 อย่าง
+- [x] **The Spires of Deshar** — สวดที่ศาล Sisters of Garukhan → +10% กันไฟฟ้า (2026-12-22)
+- [x] **The Valley of the Titans** — วาง Sun Clan Relic และ Kabala Clan Relic บน Relic Altar → +1 ช่อง Charm และเลือกโบนัส 1 อย่าง (เลือก ชาร์จ Charm +30%)
 
 ## Act 3 (5)
 
 - [ ] **Jungle Ruins** — ฆ่า Mighty Silverfist → +2 แต้มสกิล
 - [ ] **Venom Crypts** — เอา Corpse-snake Venom ไปให้ Servi → เลือก 1 จาก 3 (เปลี่ยนได้)
-- [ ] **Azak Bog** — ฆ่า Ignagduk, the Bog Witch แล้วใช้ Gemrot Skull → +30 Spirit
-- [ ] **Jiquani's Machinarium** — เปิดห้อง Blackjaw ด้วย Small Soul Core ฆ่าแล้วใช้ Flame Core → +10% กันไฟ
+- [x] **Azak Bog** — ฆ่า Ignagduk, the Bog Witch แล้วใช้ Gemrot Skull → +30 Spirit (2026-12-26 · Spirit 30→60)
+- [x] **Jiquani's Machinarium** — เปิดห้อง Blackjaw ด้วย Small Soul Core ฆ่าแล้วใช้ Flame Core → +10% กันไฟ (2026-12-26 · ได้ The Flame Core)
 - [ ] **Aggorat (อดีต)** — วาง Sacrificial Heart ที่ดรอปจากศัตรู Vaal บนแท่น Blood Sacrifice → +2 แต้มสกิล
 
 ## Act 4 (8)

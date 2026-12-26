@@ -281,16 +281,16 @@ Node เล็ก: ดาเมจกับมอนที่ติดไฟ 14%
 
 ### สกิล
 
-| รูป | สกิล | Support | ชุดอาวุธ | ทำแล้วได้อะไร |
-|---|---|---|---|---|
-| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldwall.webp) | **Shield Wall** | Rapid Attacks I · Magnified Area I · Fire Attunement | 1 | วางกำแพงเร็วขึ้น · ระเบิดวงใหญ่ขึ้น · มีดาเมจไฟเพิ่ม → **ตัวทำดาเมจหลัก** |
-| ![[poe2-infernal-cry.png\|36]] | Infernal Cry | Tireless · Raging Cry | 2 | **ระเบิดกำแพง** + Empower + ได้ Rage |
-| ![[poe2-shockwave-totem.png\|36]] | Shockwave Totem | Urgent Totems I · Hardy Totems I | 1 | วางเร็ว เลือดเยอะ ทุบพื้นซ้ำๆ → **ดาเมจบอสเพิ่ม + ระเบิดกำแพงให้เอง** |
-| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteleapslam.webp) | Leap Slam | Rapid Attacks I | 1 | เคลื่อนที่เร็ว + เป็น Slam ใช้ระเบิดกำแพงได้ |
-| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/heraldofashskill.webp) | Herald of Ash | Magnified Area I | — | มอนตายระเบิดจุดไฟต่อ |
-| ![[poe2-shield-charge.png\|36]] | Shield Charge | Rapid Attacks I | 1 | พุ่งชนเร็วขึ้น · **ระเบิดกำแพง** + บล็อกทุกการโจมตีระหว่างพุ่ง |
-| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistinsultingcry.webp) | Intimidate | Tireless · Raging Cry | 2 | ระเบิดกำแพง + Empower คลื่นกระแทก + Rage |
-| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowdarkwhispers.webp) | Whispers of the Damned | Tireless · Raging Cry | 2 | ระเบิดกำแพง + ดาเมจเคออส + Rage (ต้องมี Dagger) |
+| รูป                                                                                   | สกิล                   | Support                                              | ชุดอาวุธ | ทำแล้วได้อะไร                                                             |
+| ------------------------------------------------------------------------------------- | ---------------------- | ---------------------------------------------------- | -------- | ------------------------------------------------------------------------- |
+| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteshieldwall.webp)     | **Shield Wall**        | Rapid Attacks I · Magnified Area I · Fire Attunement | 1        | วางกำแพงเร็วขึ้น · ระเบิดวงใหญ่ขึ้น · มีดาเมจไฟเพิ่ม → **ตัวทำดาเมจหลัก** |
+| ![[poe2-infernal-cry.png\|36]]                                                        | Infernal Cry           | Tireless · Raging Cry                                | 2        | **ระเบิดกำแพง** + Empower + ได้ Rage                                      |
+| ![[poe2-shockwave-totem.png\|36]]                                                     | Shockwave Totem        | Urgent Totems I · Hardy Totems I                     | 1        | วางเร็ว เลือดเยอะ ทุบพื้นซ้ำๆ → **ดาเมจบอสเพิ่ม + ระเบิดกำแพงให้เอง**     |
+| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/bruteleapslam.webp)       | Leap Slam              | Rapid Attacks I                                      | 1        | เคลื่อนที่เร็ว + เป็น Slam ใช้ระเบิดกำแพงได้                              |
+| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/heraldofashskill.webp)    | Herald of Ash          | Magnified Area I                                     | —        | มอนตายระเบิดจุดไฟต่อ                                                      |
+| ![[poe2-shield-charge.png\|36]]                                                       | Shield Charge          | Rapid Attacks I                                      | 1        | พุ่งชนเร็วขึ้น · **ระเบิดกำแพง** + บล็อกทุกการโจมตีระหว่างพุ่ง            |
+| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/duelistinsultingcry.webp) | Intimidate             | Tireless · Raging Cry                                | 2        | ระเบิดกำแพง + Empower คลื่นกระแทก + Rage                                  |
+| ![\|36](https://cdn.poe2db.tw/image/art/2dart/skillicons/4k/shadowdarkwhispers.webp)  | Whispers of the Damned | Tireless · Raging Cry                                | 2        | ระเบิดกำแพง + ดาเมจเคออส + Rage (ต้องมี Dagger)                           |
 
 ### ลำดับตัด Support Tier 2
 
