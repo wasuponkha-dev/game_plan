@@ -30,19 +30,20 @@ version: "1.0 (ข้อมูล ณ 2026-12-13)"
 ## Act 3 (5)
 
 - [ ] **Jungle Ruins** — ฆ่า Mighty Silverfist → +2 แต้มสกิล
-- [ ] **Venom Crypts** — เอา Corpse-snake Venom ไปให้ Servi → เลือก 1 จาก 3 (เปลี่ยนได้)
+- [ ] ⚠️ **Venom Crypts** — เอา Corpse-snake Venom ไปให้ Servi → เลือก 1 จาก 3 · **เลือกแล้วเปลี่ยนไม่ได้** (ต้านเคออส +10% · สเตตัสทุกตัว +5 · ลดผลชะลอ 15% ตาม poe2wiki)
+  - 🐞 2026-12-27: ส่งพิษแล้วกดข้ามบทสนทนา หน้าเลือกรางวัลไม่ขึ้น · เควสค้างที่ "รับยาอสรพิษ" · ค้นศพซ้ำไม่มีพิษหล่น · ออกเกมใหม่ไม่หาย → ลอง instance เมืองใหม่ (Ctrl+คลิก Waypoint) · วาร์ปกลับเมืองจากโซนยุคปัจจุบัน · เช็คต้านเคออสในหน้าตัวละคร · ถ้าไม่ได้ให้รายงานบั๊ก
 - [x] **Azak Bog** — ฆ่า Ignagduk, the Bog Witch แล้วใช้ Gemrot Skull → +30 Spirit (2026-12-26 · Spirit 30→60)
 - [x] **Jiquani's Machinarium** — เปิดห้อง Blackjaw ด้วย Small Soul Core ฆ่าแล้วใช้ Flame Core → +10% กันไฟ (2026-12-26 · ได้ The Flame Core)
-- [ ] **Aggorat (อดีต)** — วาง Sacrificial Heart ที่ดรอปจากศัตรู Vaal บนแท่น Blood Sacrifice → +2 แต้มสกิล
+- [x] **Aggorat (อดีต)** — แท่นสังเวยโลหิต ใช้ Sacrificial Dagger → **+2 แต้มพาสซีฟชุดอาวุธ** (ไม่ใช่แต้มสกิลหลัก) (2026-12-27)
 
 ## Act 4 (8)
 
 - [ ] **Journey's End** — ฆ่า Omniphobia, Fear Manifest แล้วคุยกับ Tujen → +2 แต้มสกิล
 - [ ] **Halls of the Dead** — ฆ่า Yama the White เข้า Trial of the Ancestors ส่ง Silver Coin ให้ Navali → +2 แต้มสกิล
 - [ ] **Eye of Hinekora** — หา Silent Hall ช่วงท้ายโซน → +5% Mana
-- [ ] **Halls of the Dead** — Test of Strength อันที่ 1 → +5 DEX หรือ +5% กันไฟฟ้า
-- [ ] **Halls of the Dead** — Test of Strength อันที่ 2 → +5 INT หรือ +5% กันความเย็น
-- [ ] **Halls of the Dead** — Test of Strength อันที่ 3 → +5 STR หรือ +5% กันไฟ
+- [x] **Halls of the Dead** — Test of Strength อันที่ 1 → +5 DEX หรือ +5% กันไฟฟ้า → เลือก **+5% ต้านสายฟ้า** (2026-12-27)
+- [x] **Halls of the Dead** — Test of Strength อันที่ 2 → +5 INT หรือ +5% กันความเย็น → เลือก **+5% ต้านน้ำแข็ง** (2026-12-27)
+- [x] **Halls of the Dead** — Test of Strength อันที่ 3 → +5 STR หรือ +5% กันไฟ → เลือก **+5% ต้านไฟ** (2026-12-27)
 - [ ] **Abandoned Prison** — Goddess of Justice ใน Chapel → ขวดยาฟื้น Life หรือ Mana +30%
 - [ ] **Whakapanu Island** — ฆ่า Great White One เอา Shark Fin ไปให้ Kaimana → เลือก Kaom's Lesson หรือ Rakiata's Lesson
 
