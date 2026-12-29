@@ -44,14 +44,14 @@ version: "1.0 (ข้อมูล ณ 2026-12-13)"
 - [x] **Halls of the Dead** — Test of Strength อันที่ 1 → +5 DEX หรือ +5% กันไฟฟ้า → เลือก **+5% ต้านสายฟ้า** (2026-12-27)
 - [x] **Halls of the Dead** — Test of Strength อันที่ 2 → +5 INT หรือ +5% กันความเย็น → เลือก **+5% ต้านน้ำแข็ง** (2026-12-27)
 - [x] **Halls of the Dead** — Test of Strength อันที่ 3 → +5 STR หรือ +5% กันไฟ → เลือก **+5% ต้านไฟ** (2026-12-27)
-- [ ] **Abandoned Prison** — Goddess of Justice ใน Chapel → ขวดยาฟื้น Life หรือ Mana +30%
-- [ ] **Whakapanu Island** — ฆ่า Great White One เอา Shark Fin ไปให้ Kaimana → เลือก Kaom's Lesson หรือ Rakiata's Lesson
+- [x] **Abandoned Prison** — Goddess of Justice ใน Chapel → ขวดยาฟื้น Life หรือ Mana +30% → เลือก **ฟื้นพลังชีวิตจากขวด +30%** (2026-12-28)
+- [x] **Whakapanu Island** — ฆ่า Great White One เอา Shark Fin ไปให้ Kaimana (Ngakanu) → เลือก **Kaom's Lesson** (เกราะ +30%) · คลิกขวาใช้แล้ว (2026-12-28 · เกราะในเกม 5,152 → 6,062)
 
 ## Act 5–6 (6)
 
 > [!warning]- ⚠️ สปอยล์ชื่อพื้นที่และบอสของ Act 5–6 — กดเปิดเมื่อถึง Act 5
 > **Act 5**
-> - [ ] **The Cisterns** — ทำลาย Roach Nest ที่ Waterwheel แล้วดื่ม Mysterious Vial ที่ Elwynian ให้ใน Hideaway → +5% Life
+> - [x] **The Cisterns** — ทำลาย Roach Nest ที่ Waterwheel แล้วดื่ม Mysterious Vial ที่ Elwynian ให้ใน Hideaway → +5% Life (2026-12-29)
 > - [ ] **The Grand Arena** — ฆ่า Thrax, Cyclops of Trarthus เก็บ Veronica แล้วรับ Book of Specialisation จาก Cedrus หรือ Elwynian → +2 แต้มสกิล
 > - [ ] **Blighted Crypt** — ทำลาย Heart of the Blight แล้วใช้ Gemcrust Skull → +40 Spirit
 > - [ ] **Den of Pleasure** — ฆ่า Armando, the Showman แล้วอ่าน Book of Specialisation → +2 แต้มสกิล
@@ -59,6 +59,10 @@ version: "1.0 (ข้อมูล ณ 2026-12-13)"
 > **Act 6**
 > - [ ] **Oriana's Dream** — ฆ่า Oriana, the Fractured → +2 แต้มสกิล
 > - [ ] **The Ziggurat Refuge** — คุยกับ Doryani หลังจบบอสใหญ่ → +2 แต้มสกิล
+
+## นอกรายการ 28 อย่าง
+
+- [ ] ⚠️ **Remnant ใน Expedition** — บางก้อนให้เลือกบัฟถาวร **ได้ครั้งเดียว**: +1 แต้มพาสซีฟ · +10 Spirit · หรือต้านธาตุ +5% (Maxroll · 1.0 · ยังไม่ได้ยืนยันในเกม)
 
 ## รวมที่ได้เมื่อเก็บครบ (คร่าวๆ)
 
