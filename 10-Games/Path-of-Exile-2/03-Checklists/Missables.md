@@ -52,8 +52,8 @@ version: "1.0 (ข้อมูล ณ 2026-12-13)"
 > [!warning]- ⚠️ สปอยล์ชื่อพื้นที่และบอสของ Act 5–6 — กดเปิดเมื่อถึง Act 5
 > **Act 5**
 > - [x] **The Cisterns** — ทำลาย Roach Nest ที่ Waterwheel แล้วดื่ม Mysterious Vial ที่ Elwynian ให้ใน Hideaway → +5% Life (2026-12-29)
-> - [ ] **The Grand Arena** — ฆ่า Thrax, Cyclops of Trarthus เก็บ Veronica แล้วรับ Book of Specialisation จาก Cedrus หรือ Elwynian → +2 แต้มสกิล
-> - [ ] **Blighted Crypt** — ทำลาย Heart of the Blight แล้วใช้ Gemcrust Skull → +40 Spirit
+> - [x] **The Grand Arena** — ฆ่า Thrax, Cyclops of Trarthus เก็บ Veronica แล้วรับ Book of Specialisation จาก Cedrus หรือ Elwynian → +2 แต้มสกิล (2026-12-31 · ในเกมเป็นแต้มพาสซีฟชุดอาวุธ)
+> - [x] **Blighted Crypt** — ทำลาย Heart of the Blight แล้วใช้ Gemcrust Skull → +40 Spirit (2026-12-31)
 > - [ ] **Den of Pleasure** — ฆ่า Armando, the Showman แล้วอ่าน Book of Specialisation → +2 แต้มสกิล
 >
 > **Act 6**

@@ -4,9 +4,9 @@ title: "Path of Exile 2"
 platform: "PC (Steam) · ลงไดรฟ์ D:"
 genre: "Action RPG (ARPG)"
 status: playing          # backlog | playing | paused | cleared | 100%
-completion: 61           # 0-100
+completion: 66           # 0-100
 playtime: 0              # ชั่วโมง
-chapter: "Act 5 (Lv 60) · ได้ Mysterious Vial แล้ว"
+chapter: "Act 5 (Lv 62) · ผ่าน The Grand Arena + Blighted Crypt แล้ว"
 started_date: 2026-12-13
 completed_date: 
 rating: 
@@ -17,8 +17,8 @@ tags: [game, arpg, poe2]
 # Path of Exile 2 (PoE2)
 
 > [!abstract] เปิดมาอ่านตรงนี้ก่อน
-> **สถานะ:** กำลังเล่น · Warrior **Lv 60** · **Act 5** · ท่าหลัก **Shield Wall** เจม 13 **4 ซัพ** (MA II · RA II · Brutality II · Heavy Swing) · Resonating Shield เจม 13 4 ซัพ (Stun II) · Spirit 110 ใช้ครบ (Herald of Ash + OP + Vitality I + Herbalism II) · ลงเกมไว้ที่ไดรฟ์ D: → [[10-Games/Path-of-Exile-2/06-Sessions/2026-12-29|บันทึก 2026-12-29]]
-> **ของหลัก (2026-12-29):** โล่ Plague Watch · กระบอง **Vengeance Ruin** (+3 Melee) · เสื้อ **Runeforged Champion Cuirass** (ขาว · Ward 117) · แหวน **Entropy Circle** + **Doom Finger** · ถุงมือ **Doom Grip** · หมวก **Vengeance Salvation** · สร้อย **Woe Collar** (+50 Spirit) · Keystone **Resolute Technique** + **Blood Magic** · ในเกม: เลือด 1,758 · เกราะ 7,447 · ต้านธาตุเต็ม 75% ทั้งสาม · เคออส 25% · EHP (PoB) 7,455
+> **สถานะ:** กำลังเล่น · Warrior **Lv 62** · **Act 5** · ท่าหลัก **Shield Wall** เจม 13 **4 ซัพ** (MA II · RA II · Brutality II · Heavy Swing) · Resonating Shield เจม 13 4 ซัพ (Stun II) · Spirit 150 ใช้ครบ (Herald of Ash + OP + Vitality I + Magma Barrier + Vitality II) · ลงเกมไว้ที่ไดรฟ์ D: → [[10-Games/Path-of-Exile-2/06-Sessions/2026-12-31|บันทึก 2026-12-31]]
+> **ของหลัก (2026-12-31):** โล่ Plague Watch · กระบอง **Vengeance Ruin** (+3 Melee) · เสื้อ **Runeforged Champion Cuirass** (ขาว · Ward 117) · แหวน **Entropy Circle** + **Doom Finger** · ถุงมือ **Doom Grip** · หมวก **Vengeance Salvation** · สร้อย **Woe Collar** (+50 Spirit) · Keystone **Resolute Technique** + **Blood Magic** · ในเกม (Lv 60): เลือด 1,758 · เกราะ 7,447 · ต้านธาตุเต็ม 75% ทั้งสาม · เคออส 25% · PoB (Lv 62): เลือด 1,703 · เกราะ 6,032 · EHP 8,924
 > **Ascendancy (4/8):** ✅ **Smith of Kitava** · Ascend 1 (2026-12-20): **Tantalum Alloy** + **Molten Symbol** · Ascend 2 (2026-12-25): **Kitavan Engraving** + **Flowing Metal** · ⚠️ ต้องใส่เสื้อเกราะสีขาว (ตอนนี้ Runeforged Champion Cuirass)
 > **แผนสำรอง — Warbringer:** [[10-Games/Path-of-Exile-2/05-Builds/Warbringer-แผนเล่น|แผนเล่น Warbringer]] · โทเท็ม + Earthquake → Shield Wall
 > **แผนหลัก — Smith of Kitava:** ⭐ [[10-Games/Path-of-Exile-2/05-Builds/SoK-Shield-Wall-แผนเล่น-Lv1|แผนเล่น SoK ตั้งแต่ Lv 1]] · [[10-Games/Path-of-Exile-2/05-Builds/WB-Shield-Wall-แผนเล่น-เทียบ-SoK|ตารางเทียบสองสาย]]
@@ -40,9 +40,9 @@ tags: [game, arpg, poe2]
 | หมวด | ได้แล้ว | ทั้งหมด | % |
 |---|---|---|---|
 | เนื้อเรื่อง (Act) | 4 | 6 | 67% |
-| ของถาวรจากเนื้อเรื่อง | 15 | 28 | 54% |
+| ของถาวรจากเนื้อเรื่อง | 17 | 28 | 61% |
 | Ascendancy (แต้มจากเนื้อเรื่อง) | 4 | 4 | 100% |
-| **รวม** | 23 | 38 | **61%** |
+| **รวม** | 25 | 38 | **66%** |
 
 ## เครื่องมือ
 
